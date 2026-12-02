@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>女性用風俗 AFTERGLOW｜無料の女性用性感体験</title>
+<meta name="description" content="AFTERGLOW（アフターグロー）は、女性のための無料の女性用風俗です。カウンセリングから始まる性感体験を、体験料0円でお届けします。対応するのは女性用風俗で熟練・高評価の40代〜50代の紳士のみ。完全予約制です。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+JP:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+--bg:#faf5ef; --bg-soft:#f3eae0; --surface:#fffdfa; --surface-2:#f7efe6;
+--ink:#33241c; --ink-soft:#6f5b4e; --ink-faint:#9a8574;
+--line:#e5d8c9; --line-strong:#d5c1ab;
+--accent:#a9502f; --accent-deep:#84391f; --accent-soft:#f6e3d8;
+--gold:#b98d4f; --gold-soft:#f1e6d2;
+--night:#241611; --night-2:#31201690;
+--ok:#4c7a4f; --err:#b03a2e;
+--shadow:0 18px 40px -18px rgba(90,50,25,.28);
+--radius:14px;
+color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#1c130e; --bg-soft:#241811; --surface:#271a12; --surface-2:#2e1f15;
+--ink:#f0e4d8; --ink-soft:#c9ae97; --ink-faint:#9d8271;
+--line:#453324; --line-strong:#5b4430;
+--accent:#e08a63; --accent-deep:#eda983; --accent-soft:#40251a;
+--gold:#d3ab6d; --gold-soft:#3a2b18;
+--shadow:0 18px 40px -18px rgba(0,0,0,.6);
+color-scheme:dark;
+}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Noto Sans JP",system-ui,sans-serif;font-size:16px;line-height:1.85;
+-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{font:inherit}
+button,select,summary,input,textarea{min-height:44px}
+.serif{font-family:"Noto Serif JP",serif}
+.latin{font-family:"Cormorant Garamond","Noto Serif JP",serif;letter-spacing:.14em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head>.latin{color:var(--gold);font-size:.95rem;text-transform:uppercase;margin:0 0 6px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.55rem,4.5vw,2.1rem);
+font-weight:700;line-height:1.45;margin:0 0 12px}
+.sec-head p{color:var(--ink-soft);margin:0}
+.reveal{opacity:1;transform:none}
+
+/* ---------- age gate ---------- */
+.gate{position:fixed;inset:0;z-index:100;overflow-y:auto;color:#fff;
+background:linear-gradient(180deg,rgba(26,13,7,.58) 0%,rgba(26,13,7,.68) 45%,rgba(26,13,7,.93) 100%),url("assets/hero-spa.png") center/cover no-repeat #241611;
+padding:52px 20px 60px}
+.gate[hidden]{display:none}
+.gate-inner{max-width:620px;margin:0 auto}
+.gate-inner>.latin{font-size:clamp(2.5rem,8.5vw,3.8rem);font-weight:500;line-height:1.05;margin:0;
+text-shadow:0 2px 30px rgba(0,0,0,.5)}
+.gate-inner>.jp-sub{letter-spacing:.42em;font-size:.85rem;color:#f3d9b8;margin:6px 0 22px}
+.gate-headline{font-family:"Noto Serif JP",serif;font-size:clamp(1.45rem,5vw,2.15rem);
+font-weight:600;line-height:1.6;margin:0 0 14px;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.gate-lead{color:#f5e9dc;font-size:.98rem;margin:0 0 30px;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.gate-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;
+max-width:460px;width:100%;margin:0 auto;padding:36px 32px;text-align:center;box-shadow:var(--shadow)}
+.gate-card h2{color:var(--ink)}
+@media (max-width:560px){.gate{padding:40px 16px 48px}.gate-card{padding:30px 22px}}
+.gate-card p{color:var(--ink-soft);font-size:.92rem;text-align:left}
+.gate-btns{display:grid;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+border-radius:999px;border:1px solid transparent;padding:12px 26px;min-height:48px;
+font-weight:700;text-decoration:none;cursor:pointer;transition:background.2s,border-color.2s,transform.15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-deep)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.gate-note{font-size:.78rem;color:var(--ink-faint);margin-top:16px;text-align:center}
+.gate-denied{color:var(--err);font-weight:700}
+
+/* ---------- header ---------- */
+header.site{position:fixed;top:0;left:0;right:0;z-index:50;
+transition:background.3s,border-color.3s;border-bottom:1px solid transparent}
+header.site.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;
+max-width:1080px;margin:0 auto;padding:12px 20px}
+.brand{text-decoration:none;color:var(--ink);line-height:1.15}
+header.site:not(.scrolled)>.nav>.brand{color:#fdf6ee}
+.brand>.latin{font-size:1.35rem;font-weight:600}
+.brand small{display:block;font-size:.62rem;letter-spacing:.34em;color:var(--gold)}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:500;
+padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--accent)}
+.nav-links a.cta{background:var(--accent);color:#fff;font-weight:700;padding:10px 20px}
+.nav-links a.cta:hover{background:var(--accent-deep);color:#fff}
+@media (max-width:760px){.nav-links a:not(.cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;
+padding:130px 0 64px;overflow:hidden;background:#241611}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero::after{content:"";position:absolute;inset:0;
+background:linear-gradient(180deg,rgba(26,13,7,.42) 0%,rgba(26,13,7,.08) 38%,rgba(26,13,7,.78) 100%)}
+.hero>.wrap{position:relative;z-index:2;width:100%}
+.hero>.wrap>.latin{font-size:clamp(2.6rem,9vw,4.6rem);font-weight:500;line-height:1.05;margin:0;
+text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hero>.wrap>.jp-sub{letter-spacing:.42em;font-size:.85rem;color:#f3d9b8;margin:6px 0 22px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(1.5rem,5.2vw,2.3rem);
+font-weight:600;line-height:1.6;margin:0 0 14px;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.hero p.lead{max-width:560px;color:#f5e9dc;font-size:.98rem;margin:0 0 28px;
+text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn-light{background:#fff;color:#33241c}
+.btn-light:hover{background:#f6e3d8}
+.btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-outline-w:hover{border-color:#fff;color:#fff}
+
+/* ---------- concept ---------- */
+.concept-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media (max-width:820px){.concept-grid{grid-template-columns:1fr}}
+.concept-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.concept-grid figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2.1}
+.points{display:grid;gap:18px;margin-top:26px}
+.point{display:flex;gap:16px}
+.point>.num{font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:var(--gold);
+line-height:1;flex:none;width:44px}
+.point h3{font-family:"Noto Serif JP",serif;font-size:1.05rem;margin:0 0 4px}
+.point p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- compare ---------- */
+.compare{background:var(--bg-soft)}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+table.cmp th,table.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:none}
+table.cmp thead th{font-family:"Noto Serif JP",serif;background:var(--surface-2)}
+table.cmp thead th.us{color:var(--accent)}
+table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--ink-soft);font-size:.86rem}
+table.cmp td.us{font-weight:700}
+.free-note{margin-top:16px;color:var(--ink-soft);font-size:.88rem}
+  @media (max-width:640px){
+    .table-scroll{overflow-x:visible}
+    table.cmp{min-width:0}
+    table.cmp thead{display:none}
+    table.cmp,table.cmp tbody,table.cmp tr,table.cmp th,table.cmp td{display:block;width:100%}
+    table.cmp tr{padding:12px 0;border-bottom:1px solid var(--line)}
+    table.cmp tr:last-child{border-bottom:none}
+    table.cmp tbody th{border-bottom:none;padding:2px 18px 6px;font-size:.95rem;color:var(--ink)}
+    table.cmp td{border-bottom:none;padding:3px 18px}
+    table.cmp td::before{content:"女性用風俗：";font-size:.78rem;font-weight:700;color:var(--ink-faint);margin-right:6px}
+    table.cmp td.us::before{content:"AFTERGLOW：";color:var(--accent)}
+  }
+
+/* ---------- menu ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:820px){.menu-grid{grid-template-columns:1fr}}
+.menu-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+padding:28px 24px;position:relative}
+.menu-card.hot{border-color:var(--gold);box-shadow:var(--shadow)}
+.menu-card>.tag{position:absolute;top:-12px;right:18px;background:var(--gold);color:#fff;
+font-size:.72rem;font-weight:700;border-radius:999px;padding:4px 12px;letter-spacing:.06em}
+.menu-card h3{font-family:"Noto Serif JP",serif;font-size:1.12rem;margin:0 0 2px}
+.menu-card>.time{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.1em}
+.menu-card>.price{font-family:"Noto Serif JP",serif;font-size:1.9rem;margin:12px 0 4px}
+.menu-card>.price>small{font-size:.8rem;color:var(--ink-soft)}
+.menu-card ul{margin:14px 0 0;padding:0;list-style:none;color:var(--ink-soft);font-size:.9rem}
+.menu-card ul li{padding:5px 0 5px 20px;position:relative}
+.menu-card ul li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;
+border-radius:50%;background:var(--accent-soft);border:1.5px solid var(--accent)}
+.fee-table{width:100%;border-collapse:collapse;margin:18px 0 4px;font-size:.93rem;
+border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fee-table th,.fee-table td{padding:11px 14px;text-align:left;vertical-align:top}
+.fee-table tr+tr th,.fee-table tr+tr td{border-top:1px solid var(--line)}
+.fee-table th{font-family:"Noto Serif JP",serif;background:var(--surface-2);white-space:nowrap;width:42%}
+.fee-table td{font-weight:700}
+.fee-table td>span{display:block;font-weight:400;font-size:.82rem;color:var(--ink-soft)}
+
+/* ---------- therapists ---------- */
+.therapists{background:var(--night);color:#f3e7da}
+.therapists>.wrap>.sec-head>h2{color:#fdf6ee}
+.therapists>.wrap>.sec-head>p{color:#cdb39d}
+.th-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:820px){.th-grid{grid-template-columns:1fr}}
+.th-card{background:#2e1e14;border:1px solid #4a3423;border-radius:var(--radius);padding:28px 24px}
+.th-ava{width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+font-family:"Cormorant Garamond",serif;font-size:1.8rem;color:#fff;margin-bottom:16px;
+background:radial-gradient(circle at 32% 30%,#d99a6c,#a9502f 72%)}
+.th-card:nth-child(2)>.th-ava{background:radial-gradient(circle at 32% 30%,#c8a15e,#8a6428 72%)}
+.th-card:nth-child(3)>.th-ava{background:radial-gradient(circle at 32% 30%,#a97a68,#6e4034 72%)}
+.th-card h3{font-family:"Noto Serif JP",serif;font-size:1.25rem;margin:0}
+.th-card>.role{color:#d3ab6d;font-size:.8rem;letter-spacing:.14em;margin:2px 0 12px}
+.th-card p{color:#d8c3ae;font-size:.9rem;margin:0 0 14px}
+.th-tags{display:flex;flex-wrap:wrap;gap:6px}
+.th-tags span{font-size:.74rem;border:1px solid #5b4430;border-radius:999px;padding:4px 10px;color:#e8d5bf}
+.th-meta{margin-top:16px;padding-top:14px;border-top:1px solid #4a3423;font-size:.82rem;color:#b99a7f}
+.sample-note{margin-top:22px;font-size:.8rem;color:#a5886e}
+
+/* ---------- areas ---------- */
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.area-note{margin:22px 0 0;text-align:center;color:var(--ink-soft);font-size:.95rem}
+@media (max-width:820px){.area-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.area-grid{grid-template-columns:1fr}}
+.area-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.area-card h3{font-family:"Noto Serif JP",serif;font-size:1.3rem;margin:0 0 2px}
+.area-card>.en{font-family:"Cormorant Garamond",serif;letter-spacing:.18em;color:var(--gold);
+font-size:.78rem;text-transform:uppercase}
+.area-card p{color:var(--ink-soft);font-size:.89rem;margin:10px 0 0}
+.area-card>.status{display:inline-block;margin-top:14px;font-size:.76rem;font-weight:700;
+border-radius:999px;padding:4px 12px;background:var(--accent-soft);color:var(--accent)}
+.area-card>.status.req{background:var(--gold-soft);color:#8a6428}
+@media (prefers-color-scheme: dark){.area-card>.status.req{color:var(--gold)}}
+.travel-banner{margin-top:34px;border-radius:var(--radius);overflow:hidden;position:relative;
+min-height:230px;display:flex;align-items:flex-end;color:#fff}
+.travel-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.travel-banner::after{content:"";position:absolute;inset:0;
+background:linear-gradient(90deg,rgba(26,13,7,.88),rgba(26,13,7,.62) 60%,rgba(26,13,7,.4))}
+.travel-banner>.inner{position:relative;z-index:2;padding:28px;max-width:560px}
+.travel-banner h3{font-family:"Noto Serif JP",serif;font-size:1.3rem;margin:0 0 6px}
+.travel-banner p{margin:0;color:#f3e4d3;font-size:.92rem}
+
+/* ---------- flow ---------- */
+.flow{background:var(--bg-soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.step>.no{font-family:"Cormorant Garamond",serif;font-size:2.1rem;color:var(--gold);line-height:1}
+.step h3{font-family:"Noto Serif JP",serif;font-size:1.02rem;margin:10px 0 6px}
+.step p{margin:0;color:var(--ink-soft);font-size:.88rem}
+.step>p>.hl{color:var(--accent);font-weight:700}
+
+/* ---------- booking form ---------- */
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;
+padding:36px 30px;box-shadow:var(--shadow)}
+@media (max-width:560px){.form-card{padding:28px 20px}}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:640px){.f-grid{grid-template-columns:1fr}}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:.88rem}
+.field>label>.req{color:var(--accent);font-size:.74rem;margin-left:6px}
+.field>label>.opt{color:var(--ink-faint);font-size:.74rem;margin-left:6px;font-weight:400}
+.field input,.field select,.field textarea{border:1px solid var(--line-strong);border-radius:10px;
+background:var(--bg);color:var(--ink);padding:11px 13px;width:100%}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.cand{border:1px dashed var(--line-strong);border-radius:12px;padding:16px;background:var(--surface-2)}
+.cand legend{font-weight:700;font-size:.9rem;padding:0 6px}
+.cand>.f-grid{gap:12px}
+.hint{font-size:.8rem;color:var(--ink-soft);margin:0}
+.hint.warn{color:var(--accent);font-weight:700}
+.form-err{display:none;background:#fbeae8;color:#8c2f24;border:1px solid #eec5c0;
+border-radius:10px;padding:12px 16px;font-size:.88rem;margin-bottom:18px}
+@media (prefers-color-scheme: dark){.form-err{background:#3d1d18;color:#f0b8ae;border-color:#6b3a30}}
+.form-err.show{display:block}
+.summary{display:none;margin-top:26px;border:1px solid var(--gold);border-radius:14px;
+padding:24px;background:var(--gold-soft)}
+.summary.show{display:block}
+.summary h3{font-family:"Noto Serif JP",serif;margin:0 0 8px;font-size:1.1rem}
+.summary pre{white-space:pre-wrap;word-break:break-word;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:16px;font-size:.86rem;
+font-family:"Noto Sans JP",sans-serif;line-height:1.8;color:var(--ink)}
+.summary>.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.copied{font-size:.82rem;color:var(--ok);font-weight:700;align-self:center}
+
+/* ---------- survey & faq ---------- */
+.voices-grid,.survey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.voices-grid,.survey-grid{grid-template-columns:1fr}}
+.voice,.survey-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.voice>.stars{color:var(--gold);letter-spacing:.2em;font-size:.85rem}
+.voice p{font-size:.92rem;margin:10px 0 12px}
+.voice>.who{color:var(--ink-faint);font-size:.8rem}
+.survey-card>.who{font-weight:700;font-size:.92rem;margin:0 0 4px}
+.survey-card>.meta{color:var(--ink-faint);font-size:.78rem;margin:0 0 16px}
+.survey-card dl{margin:0;display:grid;gap:0}
+.survey-card dl>div{padding:10px 0;border-top:1px solid var(--line)}
+.survey-card dl>div:first-child{border-top:none;padding-top:2px}
+.survey-card dt{font-size:.76rem;font-weight:700;color:var(--ink-faint);letter-spacing:.04em;margin:0 0 2px}
+.survey-card dd{margin:0;font-size:.92rem}
+.survey-card dd .stars{color:var(--gold);letter-spacing:.18em;font-size:.85rem;margin-right:6px}
+.survey-card .free{margin:14px 0 0;padding:14px;background:var(--surface-2);border-radius:10px;font-size:.88rem;color:var(--ink-soft)}
+.survey-card .free strong{display:block;font-size:.76rem;color:var(--ink-faint);letter-spacing:.04em;margin-bottom:4px}
+.survey-card>.therapist{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:4px 12px;margin:0 0 14px}
+.survey-card>.body{margin:0;font-size:.92rem;line-height:1.95;color:var(--ink)}
+.survey-card>.source-note{margin:14px 0 0;font-size:.78rem;color:var(--ink-faint)}
+.survey-note{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;color:var(--ink-soft);font-size:.9rem}
+.survey-note strong{color:var(--ink)}
+.faq-list{display:grid;gap:10px;max-width:820px}
+details.faq{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.faq summary{cursor:pointer;padding:18px 20px;font-weight:700;list-style:none;
+display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:56px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:400;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq>.a{padding:0 20px 20px;color:var(--ink-soft);font-size:.93rem}
+details.faq>.a>p{margin:0}
+details.faq>.a>p+p{margin-top:12px}
+details.faq>.a>ul{margin:10px 0 0;padding-left:1.4em;display:grid;gap:4px}
+
+/* ---------- sns / footer ---------- */
+.sns{background:var(--bg-soft)}
+.sns-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.sns-grid{grid-template-columns:1fr}}
+.sns-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.sns-card h3{font-family:"Noto Serif JP",serif;margin:0 0 4px;font-size:1.08rem}
+.sns-card>.handle{font-family:"Cormorant Garamond",serif;letter-spacing:.08em;color:var(--accent);
+font-size:1.15rem;font-weight:600}
+.sns-card p{color:var(--ink-soft);font-size:.89rem;margin:8px 0 0}
+.sns-card>.soon{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:var(--gold-soft);color:#8a6428;border-radius:999px;padding:4px 12px}
+@media (prefers-color-scheme: dark){.sns-card>.soon{color:var(--gold)}}
+.sns-card>.open{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:#06c755;color:#fff;border-radius:999px;padding:4px 12px}
+.sns-card>.handle a{color:inherit;text-decoration:none}
+.sns-card>.handle a:hover{text-decoration:underline}
+.sns-card>a.live{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:var(--accent);color:#fff;border-radius:999px;padding:6px 14px;text-decoration:none;min-height:32px}
+.sns-card>a.live:hover{background:var(--accent-deep)}
+.sns-card.line-card{border-color:#06c755}
+footer{background:var(--night);color:#cdb39d;padding:56px 0 40px;font-size:.85rem}
+footer>.wrap>.f-cols>div>.latin{color:#f3e7da;font-size:1.3rem}
+footer h4{color:#f3e7da;font-family:"Noto Serif JP",serif;font-size:.95rem;margin:0 0 10px}
+.f-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-bottom:36px}
+@media (max-width:760px){.f-cols{grid-template-columns:1fr}}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#cdb39d;text-decoration:none}
+footer a:hover{color:#fff}
+.f-bottom{border-top:1px solid #453324;padding-top:22px;display:grid;gap:8px;color:#9d8271;font-size:.78rem}
+/* ---------- homage blocks ---------- */
+.plain-list{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}
+.plain-list li{padding:12px 16px 12px 36px;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:.95rem}
+.plain-list li::before{content:"";position:absolute;left:16px;top:22px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.anxiety-list li{font-weight:700}
+.fine-note{margin:20px 0 0;font-size:.78rem;color:var(--ink-faint);line-height:1.7}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media (max-width:820px){.two-col{grid-template-columns:1fr}}
+.menu-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+@media (max-width:820px){.menu-list{grid-template-columns:1fr}}
+.menu-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.menu-item h3{font-family:"Noto Serif JP",serif;font-size:1.02rem;margin:0 0 6px}
+.menu-item p{margin:0;color:var(--ink-soft);font-size:.89rem}
+.safety-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:820px){.safety-grid{grid-template-columns:1fr}}
+.safety-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.safety-item h3{font-family:"Noto Serif JP",serif;font-size:1rem;margin:0 0 6px}
+.safety-item p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.th-qa{margin:14px 0 0;display:grid;gap:8px;font-size:.86rem;color:#d8c3ae}
+.th-qa div{display:grid;grid-template-columns:86px 1fr;gap:10px}
+.th-qa dt{color:#d3ab6d;font-weight:700}.th-qa dd{margin:0}
+.dayflow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+@media (max-width:900px){.dayflow{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.dayflow{grid-template-columns:1fr}}
+.cta-band{background:var(--night);color:#f3e7da;padding:56px 0}
+.cta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+@media (max-width:820px){.cta-grid{grid-template-columns:1fr 1fr}}
+.cta-grid a{background:#2e1e14;border:1px solid #4a3423;border-radius:12px;padding:18px;color:#f3e7da;text-decoration:none;font-weight:700;text-align:center}
+.cta-band .center{text-align:center}
+
+/* ---------- booking page / conditions ---------- */
+.conditions-card{background:var(--surface);border:1px solid var(--gold);border-radius:14px;padding:28px 28px;margin:0 0 24px;box-shadow:var(--shadow)}
+.conditions-card h3{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:0 0 8px;line-height:1.5}
+.conditions-card>.latin{color:var(--gold);font-size:.85rem;text-transform:uppercase;margin:0 0 4px;letter-spacing:.14em}
+.conditions-card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.conditions-card ul{margin:14px 0;padding:0;list-style:none;display:grid;gap:8px}
+.conditions-card ul li{padding:12px 14px 12px 36px;position:relative;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:.95rem;color:var(--ink)}
+.conditions-card ul li::before{content:"";position:absolute;left:16px;top:20px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.conditions-card .sub-box{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.conditions-card .sub-box h4{font-family:"Noto Serif JP",serif;font-size:.98rem;margin:0 0 6px}
+.booking-teaser{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:36px 30px;box-shadow:var(--shadow);text-align:center}
+.booking-teaser h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.4rem,4vw,1.9rem);margin:0 0 10px;line-height:1.5}
+.booking-teaser p{color:var(--ink-soft);max-width:640px;margin:0 auto 14px;font-size:.95rem}
+.booking-teaser ul{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;list-style:none;margin:16px 0 22px;padding:0}
+.booking-teaser ul li{font-size:.82rem;font-weight:700;border:1px solid var(--line-strong);border-radius:999px;padding:6px 14px;background:var(--surface-2)}
+
+.cta-band h2{font-family:"Noto Serif JP",serif;color:#fdf6ee;margin:0 0 10px}
+</style>
+</head>
+<body>
+
+<!-- 年齢確認 -->
+<div class="gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="gate-inner">
+<p class="latin">AFTERGLOW</p>
+<p class="jp-sub">ア フ タ ー グ ロ ー</p>
+<p class="gate-headline">無料の女性用性感体験を、<br />安心できる形で。</p>
+<p class="gate-lead">AFTERGLOWは、関西を拠点に、女性用風俗の現場で長く腕を磨き、高い評価を得てきた40代〜50代の紳士だけが対応します。「感じにくい」「イキにくい」といった体の悩みを抱えたままにせず、自分の感じ方を知るきっかけとして、初めての方にも安心してお試しいただけます。</p>
+<div class="gate-card">
+<h2 id="gateTitle" class="serif" style="font-size:1.15rem;margin:0 0 10px">年齢確認</h2>
+<p>当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。</p>
+<p id="gateMsg">あなたは18歳以上ですか？</p>
+<div class="gate-btns">
+<button class="btn btn-primary" id="gateYes" type="button">18歳以上です（入る）</button>
+<button class="btn btn-ghost" id="gateNo" type="button">18歳未満です（出る）</button>
+</div>
+<p class="gate-note" style="text-align:center">※本サイトは正式公開に向けた準備中です</p>
+</div>
+</div>
+</div>
+
+<header class="site" id="siteHeader">
+<nav class="nav" aria-label="メインナビゲーション">
+<a class="brand" href="#top"><span class="latin">AFTERGLOW</span><small>アフターグロー</small></a>
+<div class="nav-links">
+<a href="#concept">コンセプト</a>
+<a href="#menu">体験内容</a>
+<a href="#therapists">セラピスト</a>
+<a href="#areas">エリア</a>
+<a href="#faq">よくある質問</a>
+<a class="cta" href="#booking">お申し込み</a>
+</div>
+</nav>
+</header>
+
+<div id="mainView">
+<!-- ヒーロー -->
+<div class="hero" id="top">
+<img class="bg" src="assets/hero-spa.png" alt="キャンドルの灯りに包まれた、静かな個室" />
+<div class="wrap">
+<p class="latin">AFTERGLOW</p>
+<p class="jp-sub">ア フ タ ー グ ロ ー</p>
+<h1>無料の女性用性感体験を、<br />安心できる形で。</h1>
+<p class="lead">AFTERGLOWは、関西を拠点に、女性用風俗の現場で長く腕を磨き、高い評価を得てきた40代〜50代の紳士だけが対応します。「感じにくい」「イキにくい」といった体の悩みを抱えたままにせず、自分の感じ方を知るきっかけとして、初めての方にも安心してお試しいただけます。</p>
+<div class="hero-cta">
+<a class="btn btn-light" href="#booking">お申し込みはこちら</a>
+<a class="btn btn-outline-w" href="#survey">女性の感想を見る</a>
+</div>
+</div>
+</div>
+
+<!-- コンセプト -->
+<section id="concept">
+<div class="wrap">
+<div class="two-col">
+<div class="reveal">
+<div class="sec-head" style="margin-bottom:0">
+<p class="latin">What is Female Fuzoku?</p>
+<h2>女性用風俗とは？<br />いま注目されている理由</h2>
+<p>女性用風俗とは、女性が自分のペースで心と体をほぐし、感じる力を取り戻していくための、大人の女性向けの体験です。一時的な刺激だけを求めるものではなく、安心できる相手と過ごす時間そのものを大切にするものとして、近年広がっています。</p>
+</div>
+<p style="color:var(--ink-soft)">こんな想いを持つ女性が、AFTERGLOWを利用しています。</p>
+<ul class="plain-list">
+<li>日常の疲れを癒したい</li>
+<li>ストレスを発散したい</li>
+<li>信頼できる相手と、安心できる時間を過ごしたい</li>
+<li>パートナーとの関係がうまくいかない</li>
+<li>感じにくい・イキにくいなど、自分の体の悩みを相談したい</li>
+<li>誰にも言えなかった悩みを、否定されずに聞いてほしい</li>
+<li>「こうしてほしい」を自分の言葉で伝えられる時間を過ごしたい</li>
+<li>料金を気にせず、気軽に試してみたい</li>
+</ul>
+<p style="color:var(--ink-soft)">そんなさまざまなニーズに応える形で生まれた、無料の女性用風俗がAFTERGLOWです。</p>
+</div>
+<figure class="reveal" style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+<img src="assets/massage.webp" alt="キャンドルの灯りのなかで背中のマッサージを受ける女性" loading="lazy" />
+</figure>
+</div>
+
+<div style="margin-top:64px" class="reveal">
+<div class="sec-head">
+<p class="latin">About AFTERGLOW</p>
+<h2>AFTERGLOWとは？<br />あなたのペースで、ゆっくりと</h2>
+<p>AFTERGLOWは、女性が自分のペースで心と体をほぐしていくための、無料の女性用風俗です。決まった場所に足を運ぶのではなく、ご希望に合わせて日程を組み立て、経験豊かな紳士が担当します。少し緊張している方も、体の悩みを抱えている方も、まずはカウンセリングでゆっくりお話を聞かせてください。「こうしてほしい」も「これはしてほしくない」も、あなたの気持ちに耳を傾けながら、無理のない時間を一緒に作っていきます。体験料は無料ですので、初めての方もどうぞ気軽にお試しください。</p>
+</div>
+<ul class="plain-list">
+<li><strong>あなたの気持ちを、最初に聞きます</strong> — カウンセリングで、ご希望も「してほしくないこと」もゆっくりうかがってから始めます。急がせることはありません</li>
+<li><strong>落ち着いた、経験豊かな紳士が担当します</strong> — 女性用風俗の現場で長く経験を積み、高い評価を得てきた方だけが担当します。若さや派手さではなく、技術と落ち着きを大切にしています</li>
+<li><strong>否定されず、尊重される時間を大切にします</strong> — 体の悩みも、感じ方のことも、話したいことはそのまま聞きます。否定したり、笑ったり、急かしたりはしません。「こうしてほしい」も「これはしてほしくない」も言えること、そしてその言葉がそのまま尊重されることが、安心して身を委ねるための第一歩だと考えています</li>
+<li><strong>ご相談は、いつでも運営へ</strong> — 日程の調整は運営がお手伝いします。個人同士で直接やり取りする心配はありません</li>
+</ul>
+<p class="fine-note">※ AFTERGLOWは、女性と担当の紳士をおつなぎする無料のマッチングサービスです。お申し込み後の日程調整は、運営が間に入って行います。</p>
+</div>
+
+
+</div>
+</section>
+
+<!-- 無料について -->
+<section class="compare" id="about">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Why Free?</p>
+<h2>AFTERGLOWは、<br />無料の女性用風俗です</h2>
+<p>AFTERGLOWは、女性用風俗の体験を無料で受けられるサービスです。カウンセリングから始まり、オイルを使った全身のマッサージや性感開発など、ご希望や体の悩みに合わせて内容を組み立てます。なぜ無料なのか、その理由ははっきりしています。担当する紳士が「女性に喜んでもらうこと」と「自分の技術を磨くこと」自体を目的に活動していて、施術の対価を求めていないからです。だから、体験料をいただくことは一切ありません。施術後に金額を提示したり、内容の変更や延長で料金がかかったりすることもありません。料金を気にせず、まずは気軽にお試しください。</p>
+</div>
+<ul class="plain-list reveal">
+<li><strong>体験料は0円です</strong> — 体験料をいただくことは一切ありません。あとから請求することも、施術後に金額を提示することもありません</li>
+<li><strong>追加料金もありません</strong> — 内容のご希望や当日の変更で、体験料がかかることはありません</li>
+<li><strong>体験の内容</strong> — カウンセリング、性感マッサージ、アロマオイルマッサージ、性感開発など（詳しくは「体験内容」をご覧ください）</li>
+<li><strong>担当</strong> — 経験豊かな紳士のみが対応します（人柄や得意な施術は「セラピスト」紹介をご覧ください）</li>
+<li><strong>ご予約</strong> — 候補日を3つまでお知らせいただき、運営が日程を調整します</li>
+<li><strong>場所</strong> — ホテル等でお会いします（エリアによる）</li>
+</ul>
+<p class="free-note reveal">※ ご負担いただく可能性があるのは、ホテル代のみです（年齢による扱いは「よくある質問」をご覧ください）。それ以外に、請求が発生することはありません。ホテル代の金額は当日の精算時に確定します。</p>
+</div>
+</section>
+
+<!-- 体験内容 -->
+<section id="menu">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Experience</p>
+<h2>女性用性感体験の内容</h2>
+<p>AFTERGLOWの女性用性感体験は、カウンセリングから始まり、オイルを使った全身のマッサージや性感開発などを組み合わせて進めます。時間で区切ったコース制ではなく、当日の体調やご希望、体の悩みに合わせて内容を組み立てます。お申し込みの際に必要なのは、ご希望の開始時間だけです。施術時間の指定は不要です。そのかわり、施術には3〜4時間以上のお時間を確保していただき、終了を気にせずゆったりとお過ごしください。</p>
+</div>
+<div class="menu-list reveal">
+<article class="menu-item"><h3>カウンセリング</h3><p>希望、体の悩み、してほしくないことを最初に確認します。確認なしに進めることはありません。</p></article>
+<article class="menu-item"><h3>性感マッサージ</h3><p>全身に丁寧に触れながら、感じやすい場所を少しずつ探っていく、体験の中心です。</p></article>
+<article class="menu-item"><h3>アロマオイルマッサージ</h3><p>オイルを使い、背中・肩・脚から全身をゆっくりとほぐします。疲れやむくみが気になる方にも。</p></article>
+<article class="menu-item"><h3>性感開発</h3><p>中イキ・脳イキなど、自分の体の感じ方を知るためのアプローチです。無理に目指すものではなく、希望する方にだけ行います。</p></article>
+<article class="menu-item"><h3>性感催眠</h3><p>静かな声かけに合わせて呼吸を整え、体の力を少しずつ抜いていく誘導です。頭で考えすぎてしまう方も、感覚だけに身を委ねやすくなります。眠ってしまうようなものではなく、意識ははっきりしたまま受けていただけます。違和感があれば、その場ですぐに止められます。</p></article>
+<article class="menu-item"><h3>ソフトSM</h3><p>拘束や目隠しなど、軽い刺激を少しだけ取り入れます。強さはその場で調整し、やめたいときはすぐ止めます。</p></article>
+<article class="menu-item"><h3>ご要望に応じて</h3><p>ここにない内容でも、ご希望があればお気軽にお聞かせください。できる範囲で、当日の内容に取り入れます。</p></article>
+</div>
+<p class="hint reveal" style="margin:18px 0 26px">※ できること・できないことはセラピストにより異なります。希望はお申し込み時や当日のカウンセリングでお聞かせください。同意のない行為は行いません。</p>
+<div style="max-width:720px">
+<article class="menu-card reveal">
+<h3>料金について</h3>
+<table class="fee-table">
+<tr><th>体験料</th><td>0円</td></tr>
+<tr><th>ホテル代（30代以下）</th><td>無料<span>セラピストが負担します</span></td></tr>
+<tr><th>ホテル代（40代以上）</th><td>全額ご負担いただきます</td></tr>
+</table>
+<p class="hint" style="margin-top:12px">ご負担いただく可能性があるのはホテル代のみです。その他の費用請求はありません。ホテルは当日に決まり、金額は当日の精算時に確定します（詳しくは「よくある質問」へ）。</p>
+<p class="hint" style="margin-top:16px">当日のご都合で早めに切り上げたい場合も、遠慮なくお声がけください。</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- セラピスト -->
+<section class="therapists" id="therapists">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Therapists</p>
+<h2>対応するセラピストについて</h2>
+<p>AFTERGLOWには、女性用風俗やマッサージ店で高評価を得ている、確かな経験と技術を備えた厳選したセラピストが在籍しています。全員が40代〜50代の落ち着いた紳士で、技術だけでなく、話を聞く姿勢や清潔感、丁寧な所作まで含めて選ばれた方だけが対応します。担当は日程に合わせて運営が決めます。この紹介は、対応するセラピストの人柄や得意な施術を知っていただくためのものです。</p>
+</div>
+<div class="th-grid">
+<article class="th-card reveal">
+<div class="th-ava" aria-hidden="true">R</div>
+<h3>REN（レン）</h3>
+<p class="role">40代後半 ／ 代表セラピスト ／ 大阪・東京</p>
+<p>AFTERGLOW代表。何よりコミュニケーションを大切にし、丁寧なカウンセリングで緊張をほぐしてから施術に入ります。得意はアロマオイルマッサージと中イキ開発で、女性の反応を見ながら焦らして、少しずつ感度を高めていく進め方が持ち味です。ご希望があれば性感催眠も織り交ぜます。清潔感、紳士的で優しい対応、マッサージと施術の技術の高さ、細かいリクエストに応じる柔軟さに定評があります。関西を拠点に、全国各地での施術も担当します。</p>
+<div class="th-tags"><span>清潔感</span><span>丁寧なカウンセリング</span><span>中イキ開発</span><span>全国各地に対応</span></div>
+<dl class="th-qa"><div><dt>身長・体型</dt><dd>174cm／65kg・普通体型</dd></div><div><dt>性格</dt><dd>温和で楽天的。話しやすい雰囲気づくりを大切にしています</dd></div><div><dt>タバコ</dt><dd>吸いません</dd></div><div><dt>得意な施術</dt><dd>アロマオイルマッサージ／中イキ開発／性感催眠／ソフトSM</dd></div><div><dt>心がけ</dt><dd>カウンセリングで希望とNGを丁寧に確認し、細かいリクエストにも柔軟に応じること</dd></div></dl>
+<p class="th-meta">対応エリア：大阪・神戸・京都・名古屋・東京・仙台・札幌・福岡・沖縄</p>
+</article>
+<article class="th-card reveal">
+<div class="th-ava" aria-hidden="true">K</div>
+<h3>KAI（カイ）</h3>
+<p class="role">40代後半 ／ セラピスト ／ 東京</p>
+<p>お客様との対話を何より大切にしています。得意はアロマオイルマッサージと中イキ開発で、香りの良い高品質なアロマオイルを使って丁寧に施術します。中イキ未経験の方を導いてきた経験が豊富で、ソフトSMも得意です。ご希望があれば、痛くないスパンキングや言葉攻め、ソフトな緊縛、催眠も可能です。恥ずかしさを解いて、安心して快感に浸れるようなコミュニケーションが持ち味の、聞き上手なセラピストです。スマートなエスコートと落ち着いた雰囲気で、初めての方も安心してお任せいただけます。カウンセリングではご希望や細かいところまで丁寧に汲み取り、たくさん褒めることも大切にしています。落ち着いた素敵な声と、アロママッサージの気持ちよさにも定評があります。</p>
+<div class="th-tags"><span>聞き上手</span><span>中イキ開発</span><span>香りの良いアロマオイル</span><span>ソフトSMも得意</span></div>
+<dl class="th-qa"><div><dt>身長・体型</dt><dd>181cm／76kg・がっちり体型</dd></div><div><dt>性格</dt><dd>直感的で自由、冒険好き。聞き上手です</dd></div><div><dt>タバコ</dt><dd>吸いません</dd></div><div><dt>得意な施術</dt><dd>アロマオイルマッサージ／中イキ開発／ソフトSM／性感催眠</dd></div><div><dt>心がけ</dt><dd>カウンセリングでご希望や細かいところまで汲み取り、恥ずかしさを解いて安心してくつろげる雰囲気をつくること</dd></div></dl>
+<p class="th-meta">対応エリア：東京</p>
+</article>
+<article class="th-card reveal">
+<div class="th-ava" aria-hidden="true">S</div>
+<h3>SHO（ショウ）</h3>
+<p class="role">50代前半 ／ セラピスト ／ 大阪・京都</p>
+<p>マッサージ師としての確かな手技が持ち味の、穏やかで落ち着いた紳士です。体のつらさに寄り添う丁寧なほぐしが得意で、アロマオイルマッサージでは背中・肩から脚まで、力加減をその都度確認しながら全身をゆっくり整えていきます。特に脚のむくみや疲れのケアに定評があり、施術のあとに「体が軽くなった」と感じていただけることを大切にしています。まずはカウンセリングで体の悩みやご希望、NG（してほしくないこと）をゆっくりうかがい、確認した範囲の中で、無理のないペースで進めます。清潔感と丁寧な所作、落ち着いた対応にも心を配っていますので、初めての方も安心してお任せください。</p>
+<div class="th-tags"><span>マッサージ師の確かな手技</span><span>脚・むくみマッサージ</span><span>清潔感</span><span>丁寧なカウンセリング</span></div>
+<dl class="th-qa"><div><dt>身長・体型</dt><dd>167cm／62kg・普通体型</dd></div><div><dt>性格</dt><dd>穏やかで丁寧、体の悩みを聞くのが好き</dd></div><div><dt>タバコ</dt><dd>吸いません</dd></div><div><dt>得意な施術</dt><dd>アロマオイルマッサージ／脚・むくみマッサージ／ソフトSM</dd></div><div><dt>心がけ</dt><dd>カウンセリングで体の悩みとご希望、NGを丁寧に確認し、力加減をその都度確かめながら、施術後に体が軽くなる感覚を大切にすること</dd></div></dl>
+<p class="th-meta">対応エリア：大阪・京都</p>
+</article>
+</div>
+</div>
+</section>
+
+
+<!-- 安心して利用できる理由 -->
+<section id="safety" style="padding-top:0">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">For Beginners &amp; Safety</p>
+<h2>初めての方へ ― 安心して利用できる理由</h2>
+<p>初めての方が抱えやすい「本当に安全なのか」「無理なことをされないか」「本当に無料なのか、あとから請求されないか」「秘密が周りに知られないか」という不安に、一つずつお答えします。無料の女性用風俗だからこそ、安全の仕組みを言葉にしてご説明します。お会いして「合わない」と感じたら、施術前であればそのままお断りいただけます。ご負担いただく可能性があるのはホテル代のみです（金額は当日の精算時に確定します）。詳しい条件は<a href="#faq">よくある質問</a>でもご確認いただけます。</p>
+</div>
+<div class="safety-grid reveal">
+<div class="safety-item"><h3>1. 経験豊かな紳士のみ</h3><p>対応するのは、確かな経験と技術を備えたセラピストのみです。全員が40代〜50代の落ち着いた紳士で、どんな方が担当するかは「セラピスト」紹介で事前にご確認いただけます。</p></div>
+<div class="safety-item"><h3>2. 運営が間に入ります</h3><p>お申し込みから確定までは運営が調整します。困ったことがあれば、セラピスト本人ではなく運営にご相談いただけます。</p></div>
+<div class="safety-item"><h3>3. 同意のないことはしません</h3><p>カウンセリングでご希望とNG（してほしくないこと）を必ず事前に確認し、確認した範囲の中だけで進めます。主導権は常にあなたにあります。途中で止めたいときや変えてほしいときも、その場で遠慮なくお伝えください。その言葉はそのまま尊重されます。</p></div>
+<div class="safety-item"><h3>4. アンケートで品質を保ちます</h3><p>施術後は、運営からメールでお送りするアンケートにご協力ください。いただいた声を次のご案内や施術の改善に活かします。口コミ投稿をお願いする形式ではありません。</p></div>
+<div class="safety-item"><h3>5. 年齢確認と秘密厳守</h3><p>年齢確認があります（詳しくは<a href="#faq">よくある質問</a>へ）。お名前はニックネームで構いません。お預かりした情報は日程調整と当日のご連絡にのみ使用し、厳重に管理します。勧誘や営業連絡も行いませんので、周りの方に知られる心配はありません。</p></div>
+<div class="safety-item"><h3>6. 撮影・録音は一切しません</h3><p>施術中はもちろん、お会いしてからお見送りまでの間、撮影・録音は一切行いません。スマートフォンで写真や動画を撮ることも、会話を録音することもなく、あなたの姿や声が記録に残ることはありません。</p></div>
+<div class="safety-item"><h3>7. 清潔感と衛生面への配慮</h3><p>担当は施術前後にシャワーを浴び、爪は短く整え、手洗いを徹底してから施術に入ります。タオルやシーツ、オイルなどの備品は清潔なものを使用し、体調がすぐれない場合は施術を行いません。清潔感は、安心してお任せいただくための基本だと考えています。</p></div>
+</div>
+</div>
+</section>
+
+<!-- エリア -->
+<section id="areas">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Areas</p>
+<h2>対応エリア</h2>
+<p>対応している地域の一覧です。名古屋・東京・仙台・札幌・福岡・沖縄は、ご希望日にできるだけ沿えるよう調整いたしますが、日程の変更をお願いする場合があります。ご希望があればお気軽にご相談ください。</p>
+</div>
+
+<div class="area-grid">
+<article class="area-card reveal">
+<h3>大阪</h3><p class="en">Osaka</p>
+<p>梅田・難波・天王寺周辺を中心に対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>神戸</h3><p class="en">Kobe</p>
+<p>三宮・元町周辺を中心に対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>京都</h3><p class="en">Kyoto</p>
+<p>京都駅・四条周辺を中心に対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>名古屋</h3><p class="en">Nagoya</p>
+<p>日程を調整のうえ対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>東京</h3><p class="en">Tokyo</p>
+<p>日程を調整のうえ対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>仙台</h3><p class="en">Sendai</p>
+<p>日程を調整のうえ対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>札幌</h3><p class="en">Sapporo</p>
+<p>日程を調整のうえ対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>福岡</h3><p class="en">Fukuoka</p>
+<p>日程を調整のうえ対応しています。</p>
+</article>
+<article class="area-card reveal">
+<h3>沖縄</h3><p class="en">Okinawa</p>
+<p>那覇周辺を中心に対応しています。</p>
+</article>
+</div>
+
+<p class="area-note reveal">※ その他地域は要相談</p>
+</div>
+</section>
+
+<!-- ご利用の流れ -->
+<section class="flow" id="flow">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">How to Book</p>
+<h2>ご利用の流れ</h2>
+<p>空き枠に合わせるのではなく、あなたのご都合から組み立てる予約方法です。</p>
+</div>
+<div class="steps">
+<div class="step reveal">
+<div class="no">1</div>
+<h3>お申し込み</h3>
+<p>専用フォームから、エリア・候補日・ご希望の開始時間をお知らせください。候補日は3つまで（第1希望だけでも可）で、お申し込みは前日までです。</p>
+</div>
+<div class="step reveal">
+<div class="no">2</div>
+<h3>年齢確認・日程確定</h3>
+<p>年齢確認が済み次第、候補日の中から日程を調整し、確定日時をご連絡します。</p>
+</div>
+<div class="step reveal">
+<div class="no">3</div>
+<h3>前日のご案内</h3>
+<p>前日に、待ち合わせ場所をお知らせします。</p>
+</div>
+<div class="step reveal">
+<div class="no">4</div>
+<h3>当日の待ち合わせ・カウンセリング</h3>
+<p>ご案内した場所で待ち合わせをし、カウンセリングでご希望とNGを確認します。ホテルは当日に決まります。</p>
+</div>
+<div class="step reveal">
+<div class="no">5</div>
+<h3>施術</h3>
+<p>シャワーを浴びます。そのあと、確認した範囲の中だけで施術を進めます。</p>
+</div>
+<div class="step reveal">
+<div class="no">6</div>
+<h3>終了後・アンケート</h3>
+<p>施術後はシャワー・お見送りとなります。その後、メールでお送りするアンケートにご協力ください。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- お申し込みへの案内（フォームは別ページ） -->
+<section id="apply" style="padding-top:0">
+<div class="wrap">
+<div class="booking-teaser reveal">
+<p class="latin" style="color:var(--gold);font-size:.9rem;text-transform:uppercase;margin:0 0 6px">Booking</p>
+<h2>お申し込みはこちらから</h2>
+<a class="btn btn-primary" href="#booking">お申し込みページへ進む</a>
+</div>
+</div>
+</section>
+
+<!-- 女性の感想 -->
+<section id="survey" style="padding-top:0">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Voices</p>
+<h2>女性の感想</h2>
+<p>施術後にご協力いただいたアンケートの結果を掲載しています。施術後、運営からメールでアンケートのリンクをお送りしますので、ご協力ください。いただいた感想は、ご本人の許可がある場合のみ掲載し、今後もこちらに順次追加していきます。</p>
+</div>
+<div class="survey-grid">
+<article class="survey-card reveal">
+<p class="who">30代前半・大阪市内・会社員</p>
+<p class="meta">初めてのご利用</p>
+<p class="body">中イキをしたことがなく、感じにくいことがずっと悩みでした。カウンセリングで悩みを否定せずに聞いてもらえたので、安心してお任せできました。急がずに焦らされるように触れられていくうちに、頭がふわふわしてきて、とても気持ちよかったです。お願いして本当によかったです、ありがとうございました。</p>
+<p class="source-note">※セラピストが女性用風俗で得た口コミです</p>
+</article>
+<article class="survey-card reveal">
+<p class="who">20代前半・東京都内・美容師</p>
+<p class="meta">初めてのご利用</p>
+<p class="body">初めてで緊張して、最初はなかなか身を任せきれませんでした。香りのいいオイルでゆっくりほぐしてもらううちに、少しずつ緊張がほどけていきました。そのまま身を委ねていたら、初めてイくことができました。またぜひお願いしたいです、ありがとうございました。</p>
+<p class="source-note">※セラピストが女性用風俗で得た口コミです</p>
+</article>
+<article class="survey-card reveal">
+<p class="who">20代後半・京都市内・看護師</p>
+<p class="meta">初めてのご利用</p>
+<p class="body">夜勤続きで疲れがたまっていて、体も心も重いまま申し込みました。最初に体の悩みと「してほしくないこと」を確認してもらえたので、安心してお任せできました。施術を受けているうちに体がぽかぽか温まって心も体もじんわり満たされ、終わる頃には体が軽くなってとても癒されました。ありがとうございました。</p>
+<p class="source-note">※セラピストが女性用風俗で得た口コミです</p>
+</article>
+</div>
+<div class="survey-note reveal">
+<strong>アンケートについて：</strong>施術後に、運営からメールでリンクをお送りします。感想は、ご本人の許可がある場合のみ「女性の感想」として掲載します。届きましたらご協力ください。
+</div>
+<p class="reveal" style="margin:22px 0 0">
+<a class="btn btn-primary" href="#voices" id="toVoices">感想一覧を見る</a>
+</p>
+<p class="hint reveal" style="margin-top:10px">これから増えていくアンケート結果は、感想一覧のページに順次掲載していきます。</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="flow" id="faq">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">FAQ</p>
+<h2>よくある質問</h2>
+</div>
+<div class="faq-list reveal">
+<details class="faq">
+<summary>本当に無料ですか？あとから請求されることはありませんか？</summary>
+<div class="a"><p>はい、体験料は無料です。なぜ無料なのかというと、担当する紳士が「女性に喜んでもらうこと」と「自分の技術を磨くこと」自体を目的に活動していて、施術の対価を求めていないからです。そのため、体験料をいただくことは一切ありません。施術のあとに金額を提示したり、内容の変更や延長で料金がかかったりすることもありません。ご負担いただく可能性があるのは、ホテル代のみです（ホテル代については次の質問をご覧ください）。それ以外に請求が発生することは一切ありません。</p></div>
+</details>
+<details class="faq">
+<summary>ホテル代は誰が負担しますか？</summary>
+<div class="a"><p>年齢によって決まります。<br />30代以下：<strong>無料</strong>（セラピストが負担します）<br />40代以上：<strong>全額ご負担</strong>いただきます<br />ホテルは当日に決まります。金額は当日の精算時に確定します。ご負担いただく可能性があるのはホテル代のみで、その他の費用請求はありません。</p></div>
+</details>
+<details class="faq">
+<summary>40代以上でも利用できますか？</summary>
+<div class="a"><p>はい、ご利用いただけます。ただし、原則として<strong>30代以下に見える方に限らせていただきます</strong>。見た目の年齢は、ご本人の判断でお申し込みください。運営が判定することはありません。ホテル代については「ホテル代は誰が負担しますか？」をご覧ください。</p></div>
+</details>
+<details class="faq">
+<summary>ご利用条件について</summary>
+<div class="a">
+<p>AFTERGLOWのご利用条件は、次のとおりです。</p>
+<ul>
+<li>18歳以上の女性</li>
+<li>見た目に気を使っている方</li>
+<li>体型に気をつけている方</li>
+</ul>
+<p>いずれも自己申告制で、運営が基準を設けて判定するものではありません。ご自身で「気を付けている」と思われる方は、どうぞお気軽にお申し込みください。40代以上の方のご利用条件については「40代以上でも利用できますか？」もあわせてご覧ください。</p>
+</div>
+</details>
+<details class="faq">
+<summary>どんなセラピストが対応しますか？</summary>
+<div class="a"><p>AFTERGLOWには、女性用風俗やマッサージ店で高評価を得ている、確かな経験と技術を備えた厳選したセラピストが在籍しています。全員が40代〜50代の落ち着いた紳士で、確かな技術はもちろん、清潔感と丁寧な所作、話を聞く姿勢を大切にしています。「どんな人が来るのか分からない」という不安が一番大きいと思いますので、人柄や得意な施術は「セラピスト」紹介で事前にご確認ください。お会いして「合わない」と感じたら、施術前であればその場でお断りいただけます。</p></div>
+</details>
+<details class="faq">
+<summary>予約はいつまで受け付けていますか？</summary>
+<div class="a"><p>ご希望日の前日までお申し込みいただけます。当日のお申し込みは、日程調整が間に合わないためお受けできません。お申し込みのあと、年齢確認と日程調整を行い、確定日時をご連絡した時点で予約成立となります。</p></div>
+</details>
+<details class="faq">
+<summary>候補日は必ず3つ必要ですか？</summary>
+<div class="a"><p>第1希望だけでもお申し込みいただけます。ただ、候補日を複数いただいた方が日程が決まりやすくなります。いただいた候補日で合わない場合は、可能な日をこちらからご提案します。</p></div>
+</details>
+<details class="faq">
+<summary>時間はどのように伝えたらいいですか？</summary>
+<div class="a"><p>候補日ごとに、ご希望の開始時間だけをお知らせください。対応は朝10時からです。施術時間（何時間受けたいか）の記入は不要です（所要時間は「女性用性感体験の内容」をご覧ください）。</p></div>
+</details>
+<details class="faq">
+<summary>年齢確認はどのように行いますか？</summary>
+<div class="a"><p>お申し込みフォームで実際の年齢をご記入いただいたうえで、お申し込み後に、運転免許証やマイナンバーカードなど、顔写真と生年月日が確認できる身分証の写真を、メール（afterglow.officialjp@gmail.com）でお送りいただきます。送付先はメールのみです。番号や住所など、確認に不要な部分は隠していただいて構いません。18歳以上であることと、ご記入の年齢に相違がないことを確認でき次第、日程調整に進みます。年齢確認ができない場合は、ご利用をお断りいたします。お送りいただいた写真は年齢確認のためだけに使用し、確認後は速やかに削除します。</p></div>
+</details>
+<details class="faq">
+<summary>体験の場所と、当日の待ち合わせはどうなりますか？</summary>
+<div class="a"><p>体験の場所はホテル等で、当日に決まります。待ち合わせ場所は前日にご案内します。ご希望の待ち合わせ場所があれば、お申し込みの際にご記入いただけます。</p></div>
+</details>
+<details class="faq">
+<summary>会ってみて「合わない」と感じたら、断れますか？</summary>
+<div class="a"><p>はい。お会いして「無理だな」と感じた場合は、施術が始まる前であれば、その場でお断りいただいて大丈夫です。その場合、料金は一切かかりません。無理に我慢していただく必要はありませんので、安心してお申し込みください。</p></div>
+</details>
+<details class="faq">
+<summary>生理になった場合はどうすればいいですか？</summary>
+<div class="a"><p>体調を優先してください。分かり次第、運営（<a href="mailto:afterglow.officialjp@gmail.com">afterglow.officialjp@gmail.com</a>）へメールでご連絡いただければ、日程の変更を承ります。キャンセル料はかかりません。生理予定日が近い場合は、その前後を避けて候補日をお知らせいただけると安心です。</p></div>
+</details>
+<details class="faq">
+<summary>キャンセルや日程変更はできますか？</summary>
+<div class="a"><p>可能です。分かり次第、運営（<a href="mailto:afterglow.officialjp@gmail.com">afterglow.officialjp@gmail.com</a>）へメールで早めにお知らせください。キャンセル料はいただいておりませんが、無断キャンセルが続く場合は以降のご案内をお断りすることがあります。</p></div>
+</details>
+<details class="faq">
+<summary>初めてで緊張しています。大丈夫でしょうか？</summary>
+<div class="a"><p>初めての方でも、ご安心ください。施術前にカウンセリングの時間を設け、ご希望とNG（してほしくないこと）を必ず事前に確認してから始めます。確認した範囲の中だけで進めますので、進め方を決める主導権はあなたにあります。体の悩みや感じ方のことも、否定せずそのまま聞きますので、話したいことだけお聞かせください。施術の強さの調整はもちろん、途中で止めてほしいときも、その場で遠慮なくお伝えください。確認なしに進めることはありません。</p></div>
+</details>
+<details class="faq">
+<summary>施術後に口コミを書く必要がありますか？</summary>
+<div class="a"><p>いいえ。口コミ投稿をお願いする形式ではありません。代わりに、施術後は運営からメールでアンケートのリンクをお送りしますので、ご協力ください。総合満足度・担当の対応・施術の技術・清潔感の5段階評価や、また利用したいか・友人におすすめしたいかなどをお聞きし、改善に役立てます。感想は、ご本人の許可がある場合のみ「女性の感想」としてご紹介することがあります。</p></div>
+</details>
+<details class="faq">
+<summary>個人情報はどのように扱われますか？秘密は守られますか？</summary>
+<div class="a"><p>秘密は厳守します。お名前はニックネームでお申し込みいただけます。お申し込み情報は日程調整と当日のご連絡にのみ使用し、第三者へ提供することはありません。勧誘や営業連絡も行いません。</p></div>
+</details>
+<details class="faq">
+<summary>周りの人に知られることはありませんか？</summary>
+<div class="a"><p>ご安心ください。お申し込みはニックネームで可能で、ご連絡はお知らせいただいたメールアドレスでのみ行います。ご自宅に郵便物をお送りしたり、営業電話をかけたりすることはありません。待ち合わせ場所についてもご希望をうかがい、配慮してご案内します。また、施術中の撮影・録音は一切行いませんので、記録から知られることもありません。</p></div>
+</details>
+<details class="faq">
+<summary>撮影や録音をされることはありませんか？</summary>
+<div class="a"><p>ありません。お会いしてからお見送りまでの間、写真や動画の撮影、会話の録音は一切行いません。あなたの姿や声が記録に残ることはありませんので、安心してお過ごしください。</p></div>
+</details>
+<details class="faq">
+<summary>衛生面や清潔感は大丈夫ですか？</summary>
+<div class="a"><p>はい、徹底しています。担当は施術前後にシャワーを浴び、爪は短く整え、手洗いをしてから施術に入ります。タオルやシーツ、オイルなどの備品は清潔なものを使用し、担当の体調がすぐれない場合は施術を行いません。当日はホテルでシャワーをご利用いただけます。気になる点があれば、カウンセリングで遠慮なくお伝えください。</p></div>
+</details>
+</div>
+</div>
+</section>
+
+
+<!-- CTA -->
+<div class="cta-band">
+<div class="wrap">
+<div class="cta-grid reveal">
+<a href="#menu">体験内容</a><a href="#flow">ご利用の流れ</a><a href="#therapists">セラピスト</a><a href="#faq">よくある質問</a>
+</div>
+<div class="center reveal">
+<h2>＼ 利用は無料です ／</h2>
+<p style="color:#cdb39d;margin:0 0 18px">候補日を3つまでお知らせいただく形で、無理なく始められます。</p>
+<a class="btn btn-light" href="#booking">今すぐお申し込みする</a>
+</div>
+</div>
+</div>
+
+<!-- SNS -->
+<section class="sns" id="sns">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Follow Us</p>
+<h2>最新情報はSNSで</h2>
+<p>各地での対応日などのご案内は、SNSでお知らせします。Xは「@AFTERGLOWjpn」、Instagramは「@afterglow.japan」でご案内しています。お申し込みは専用フォームで受け付けています。公式LINE（アカウント名「AFTERGLOW」／ LINE ID「@861lypls」）では、お知らせやご相談を受け付けています。</p>
+</div>
+<div class="sns-grid">
+<article class="sns-card reveal">
+<h3>X（旧Twitter）</h3>
+<p class="handle"><a href="https://x.com/AFTERGLOWjpn" target="_blank" rel="noopener">@AFTERGLOWjpn</a></p>
+<p>各地での対応日のご案内や、日々のお知らせを発信します。</p>
+<a class="live" href="https://x.com/AFTERGLOWjpn" target="_blank" rel="noopener">開設済み ・ プロフィールを見る</a>
+</article>
+<article class="sns-card reveal">
+<h3>Instagram</h3>
+<p class="handle"><a href="https://www.instagram.com/afterglow.japan/" target="_blank" rel="noopener">@afterglow.japan</a></p>
+<p>エリアごとのお知らせや対応日のご案内など、最新情報をお届けします。</p>
+<a class="live" href="https://www.instagram.com/afterglow.japan/" target="_blank" rel="noopener">開設済み ・ プロフィールを見る</a>
+</article>
+<article class="sns-card line-card reveal">
+<h3>公式LINE</h3>
+<p class="handle">@861lypls</p>
+<p>アカウント名「AFTERGLOW」。お知らせの受け取りやご相談にご利用いただけます。お申し込み自体は、専用フォームからお願いします。LINEアプリで ID「@861lypls」を検索して友だち追加のうえ、お気軽にメッセージをお送りください。</p>
+<span class="open">開設済み ・ ご相談受付中</span><br />
+<a class="live" href="https://line.me/R/ti/p/@861lypls" target="_blank" rel="noopener">友だち追加</a>
+</article>
+</div>
+</div>
+</section>
+
+</div><!-- /mainView -->
+
+<!-- お申し込み（別ページ） -->
+<main id="bookingView" hidden>
+<section style="padding-top:130px">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Booking</p>
+<h2>お申し込みフォーム</h2>
+<p>候補日は3つまでご記入いただけます（最低1つ）。ご希望日の前日までにお申し込みいただければ大丈夫です。お時間は、ご希望の開始時間だけをご記入ください（朝10時から対応）。年齢は、年齢層ではなく実際の年齢をご記入ください。お申し込みへのご返信は、原則24時間以内を目安にメールでご連絡します。</p>
+</div>
+<div class="conditions-card reveal">
+<p class="latin">Eligibility</p>
+<h3>ご利用条件について</h3>
+<p>AFTERGLOWは無料でご利用いただけるため、ご利用条件を設けています。お申し込みの前に、こちらをご確認ください。</p>
+<ul>
+<li>18歳以上の女性</li>
+<li>見た目に気を使っている方</li>
+<li>体型に気をつけている方</li>
+</ul>
+<p>いずれも自己申告制で、運営が基準を設けて判定するものではありません。ご自身で「気を付けている」と思われる方は、どうぞお気軽にお申し込みください。</p>
+<div class="sub-box">
+<h4>40代以上の方について</h4>
+<p>40代以上の方もご利用いただけます。ただし、原則として<strong>30代以下に見える方に限らせていただきます</strong>。見た目の年齢はご本人の判断でお申し込みください。運営が判定することはありません。なお、40代以上の方はホテル代を全額ご負担いただきます（30代以下は無料です）。詳しくは「よくある質問」の「40代以上でも利用できますか？」「ホテル代は誰が負担しますか？」もあわせてご覧ください。</p>
+</div>
+<div class="sub-box">
+<h4>年齢確認について</h4>
+<p>AFTERGLOWは、安心してご利用いただけるよう、公安委員会にインターネット異性紹介事業の届出を行っています。そのため、法律の定めに従い、身分証による年齢確認を行わせていただきます。お申し込み後に、運転免許証やマイナンバーカードなど、顔写真と生年月日が確認できる身分証の写真をメールでお送りください。番号や住所など、確認に不要な部分は隠していただいて構いません。お送りいただいた写真は年齢確認のためだけに使用し、確認後は速やかに削除します。</p>
+</div>
+</div>
+<div class="form-card reveal" style="text-align:center">
+<p class="latin" style="color:var(--gold);font-size:.9rem;text-transform:uppercase;margin:0 0 6px">Application</p>
+<h3 class="serif" style="font-size:1.25rem;margin:0 0 12px;line-height:1.5">お申し込みは専用フォームから受け付けています</h3>
+<p style="color:var(--ink-soft);margin:0 auto;max-width:620px">下のボタンから専用フォーム（Googleフォーム）を開き、必要事項をご記入ください。</p>
+<ul style="text-align:left;max-width:620px;margin:20px auto 26px;padding-left:1.3em;display:grid;gap:8px;color:var(--ink-soft);font-size:.93rem">
+<li>候補日は3つまでご記入いただけます（最低1つで大丈夫です）。ご希望日の前日までお申し込みいただけます。</li>
+<li>日程は運営が調整のうえ、原則24時間以内を目安に、ご記入いただいたメールアドレスへご連絡します。</li>
+<li>お申し込み後、身分証による年齢確認をお願いしています。身分証の写真の送り方は、運営からのメールでご案内します（詳しくは上記の「年齢確認について」をご覧ください）。</li>
+</ul>
+<a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfhHgJcApSqkYc2-vf43a8oFWTQ7GoJF0tjE-YHejfoOP39vA/viewform" target="_blank" rel="noopener" style="font-size:1.05rem;padding:16px 42px">お申し込みフォームを開く</a>
+<p class="hint" style="margin:16px 0 0">フォームは新しいタブで開きます。送信後のご連絡は、運営からメールでお送りします。</p>
+</div>
+<p style="margin:28px 0 0"><a class="btn btn-ghost" href="#top">← トップページに戻る</a></p>
+</div>
+</section>
+</main>
+
+<!-- 感想一覧（別ページ） -->
+<main id="voicesView" hidden>
+<section style="padding-top:130px">
+<div class="wrap">
+<div class="sec-head">
+<p class="latin">Voices</p>
+<h2>感想一覧</h2>
+<p>施術後にご協力いただいたアンケートの結果を、こちらに順次掲載していきます。感想は、ご本人の許可がある場合のみ掲載します。</p>
+</div>
+<div class="survey-note">
+<strong>現在、掲載準備中です。</strong>これから寄せられるアンケート結果は、このページに順次追加していきます。最新の感想は、トップページの「女性の感想」でもご紹介しています。
+</div>
+<div class="survey-note">
+<strong>アンケートについて：</strong>施術後に、運営からメールでリンクをお送りします。感想は、ご本人の許可がある場合のみ「感想一覧」に掲載します。届きましたらご協力ください。
+</div>
+<p style="margin:28px 0 0">
+<a class="btn btn-ghost" href="#survey" id="backToMain">← トップページに戻る</a>
+</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="f-cols">
+<div>
+<p class="latin">AFTERGLOW</p>
+<p style="margin:8px 0 0">女性のための、無料の女性用風俗。<br />対応エリア：大阪・神戸・京都・名古屋・東京・仙台・札幌・福岡・沖縄（その他地域は要相談）。</p>
+</div>
+<div>
+<h4>メニュー</h4>
+<ul>
+<li><a href="#concept">コンセプト</a></li>
+<li><a href="#menu">体験内容</a></li>
+<li><a href="#therapists">セラピスト</a></li>
+<li><a href="#areas">対応エリア</a></li>
+<li><a href="#booking">お申し込み</a></li>
+</ul>
+</div>
+<div>
+<h4>ご利用にあたって</h4>
+<ul>
+<li>当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。</li>
+<li>ご利用条件（40代以上の方・身体つきについて）は<a href="#booking">お申し込みページ</a>と「よくある質問」に掲載しています。ホテル代については「よくある質問」をご覧ください。</li>
+<li>施術中の無理な要求・迷惑行為はお断りします。</li>
+<li>体調不良時は施術をお控えください。</li>
+<li>セラピストの募集は現在行っておりません。</li>
+</ul>
+</div>
+</div>
+<div class="f-bottom">
+<span>運営：AFTERGLOW運営チーム（関西拠点）／ お問い合わせ：<a href="mailto:afterglow.officialjp@gmail.com">afterglow.officialjp@gmail.com</a></span>
+<span>インターネット異性紹介事業 届出番号：00000</span>
+<span>© 2026 AFTERGLOW.</span>
+</div>
+</div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+/* 年齢確認ゲート */
+var gate = document.getElementById('ageGate');
+var gateMsg = document.getElementById('gateMsg');
+document.getElementById('gateYes').addEventListener('click', function(){
+gate.hidden = true;
+document.body.style.overflow = '';
+});
+document.getElementById('gateNo').addEventListener('click', function(){
+gateMsg.textContent = '当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。';
+gateMsg.classList.add('gate-denied');
+});
+document.body.style.overflow = 'hidden';
+
+/* ヘッダーのスクロール状態 */
+var header = document.getElementById('siteHeader');
+function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 30);}
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* スクロールでふわりと表示 */
+var revealEls = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window &&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+var io = new IntersectionObserver(function(entries){
+entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);}});
+}, {threshold:.12});
+revealEls.forEach(function(el){ io.observe(el);});
+} else {
+revealEls.forEach(function(el){ el.classList.add('in');});
+}
+
+/* FAQ：ひとつ開いたら他を閉じる */
+var faqs = document.querySelectorAll('details.faq');
+faqs.forEach(function(d){
+d.addEventListener('toggle', function(){
+if (d.open){ faqs.forEach(function(o){ if (o!== d) o.open = false;});}
+});
+});
+
+/* 別ページ表示（感想一覧・お申し込み）の切り替え */
+var mainView = document.getElementById('mainView');
+var voicesView = document.getElementById('voicesView');
+var bookingView = document.getElementById('bookingView');
+function showVoices(){
+mainView.hidden = true;
+voicesView.hidden = false;
+bookingView.hidden = true;
+window.scrollTo(0, 0);
+}
+function showBooking(){
+mainView.hidden = true;
+voicesView.hidden = true;
+bookingView.hidden = false;
+window.scrollTo(0, 0);
+}
+function showMain(anchorId){
+mainView.hidden = false;
+voicesView.hidden = true;
+bookingView.hidden = true;
+if (anchorId){
+var target = document.getElementById(anchorId);
+if (target){ target.scrollIntoView(); }
+} else {
+window.scrollTo(0, 0);
+}
+}
+function syncView(){
+if (window.location.hash === '#voices'){
+showVoices();
+} else if (window.location.hash === '#booking'){
+showBooking();
+} else if (!voicesView.hidden || !bookingView.hidden){
+var id = window.location.hash ? window.location.hash.slice(1) : '';
+showMain(id && id !== 'voices' && id !== 'booking' ? id : null);
+}
+}
+window.addEventListener('hashchange', syncView);
+syncView();
+
+/* お申し込みの導線は、すべて専用のお申し込みページへ直接飛ばす
+   （ハッシュが既に #booking のときでも hashchange が発火せず
+     画面が切り替わらないケースを防ぐため、クリックでも切り替える） */
+document.querySelectorAll('a[href="#booking"]').forEach(function(a){
+a.addEventListener('click', function(ev){
+ev.preventDefault();
+if (window.location.hash !== '#booking'){
+history.pushState(null, '', '#booking');
+}
+showBooking();
+});
+});
+
+})();
+</script>
+</body>
+</html>
