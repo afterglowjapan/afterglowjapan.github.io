@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>お申し込み｜女性用風俗 AFTERGLOW</title>
+<meta name="description" content="AFTERGLOW（アフターグロウ）へのお申し込み。無料の女性用風俗（女風）の体験料は無料です。候補日を3つまで送ってください。日程調整は運営が間に入って行います。" />
+<link rel="canonical" href="https://afterglowjapan.github.io/booking/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AFTERGLOW" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" content="https://afterglowjapan.github.io/booking/" />
+<meta property="og:title" content="お申し込み｜女性用風俗 AFTERGLOW" />
+<meta property="og:description" content="AFTERGLOW（アフターグロウ）へのお申し込み。無料の女性用風俗（女風）の体験料は無料です。候補日を3つまで送ってください。日程調整は運営が間に入って行います。" />
+<meta property="og:image" content="https://afterglowjapan.github.io/assets/hero-spa.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="お申し込み｜女性用風俗 AFTERGLOW" />
+<meta name="twitter:description" content="AFTERGLOW（アフターグロウ）へのお申し込み。無料の女性用風俗（女風）の体験料は無料です。候補日を3つまで送ってください。日程調整は運営が間に入って行います。" />
+<meta name="twitter:image" content="https://afterglowjapan.github.io/assets/hero-spa.webp" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AFTERGLOW","item":"https://afterglowjapan.github.io/"},{"@type":"ListItem","position":2,"name":"お申し込み","item":"https://afterglowjapan.github.io/booking/"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+JP:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+--bg:#faf5ef; --bg-soft:#f3eae0; --surface:#fffdfa; --surface-2:#f7efe6;
+--ink:#33241c; --ink-soft:#6f5b4e; --ink-faint:#9a8574;
+--line:#e5d8c9; --line-strong:#d5c1ab;
+--accent:#a9502f; --accent-deep:#84391f; --accent-soft:#f6e3d8;
+--gold:#b98d4f; --gold-soft:#f1e6d2;
+--night:#241611; --night-2:#31201690;
+--ok:#4c7a4f; --err:#b03a2e;
+--shadow:0 18px 40px -18px rgba(90,50,25,.28);
+--radius:14px;
+color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#1c130e; --bg-soft:#241811; --surface:#271a12; --surface-2:#2e1f15;
+--ink:#f0e4d8; --ink-soft:#c9ae97; --ink-faint:#9d8271;
+--line:#453324; --line-strong:#5b4430;
+--accent:#e08a63; --accent-deep:#eda983; --accent-soft:#40251a;
+--gold:#d3ab6d; --gold-soft:#3a2b18;
+--shadow:0 18px 40px -18px rgba(0,0,0,.6);
+color-scheme:dark;
+}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Noto Sans JP",system-ui,sans-serif;font-size:16px;line-height:1.85;
+-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{font:inherit}
+button,select,summary,input,textarea{min-height:44px}
+.serif{font-family:"Noto Serif JP",serif}
+.latin{font-family:"Cormorant Garamond","Noto Serif JP",serif;letter-spacing:.14em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head>.latin{color:var(--gold);font-size:.95rem;text-transform:uppercase;margin:0 0 6px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.55rem,4.5vw,2.1rem);
+font-weight:700;line-height:1.45;margin:0 0 12px}
+.sec-head p{color:var(--ink-soft);margin:0}
+.reveal{opacity:1;transform:none}
+
+/* ---------- age gate ---------- */
+.gate{position:fixed;inset:0;z-index:100;overflow-y:auto;color:#fff;
+background:linear-gradient(180deg,rgba(26,13,7,.58) 0%,rgba(26,13,7,.68) 45%,rgba(26,13,7,.93) 100%),url("../assets/hero-spa.webp") center/cover no-repeat #241611;
+padding:52px 20px 60px}
+.gate[hidden]{display:none}
+.gate-inner{max-width:620px;margin:0 auto}
+.gate-inner>.latin{font-size:clamp(2.5rem,8.5vw,3.8rem);font-weight:500;line-height:1.05;margin:0;
+text-shadow:0 2px 30px rgba(0,0,0,.5)}
+.gate-inner>.jp-sub{letter-spacing:.42em;font-size:.85rem;color:#f3d9b8;margin:6px 0 22px}
+.gate-headline{font-family:"Noto Serif JP",serif;font-size:clamp(1.45rem,5vw,2.15rem);
+font-weight:600;line-height:1.6;margin:0 0 14px;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.gate-lead{color:#f5e9dc;font-size:.98rem;margin:0 0 30px;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.gate-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;
+max-width:460px;width:100%;margin:0 auto;padding:36px 32px;text-align:center;box-shadow:var(--shadow)}
+.gate-card h2{color:var(--ink)}
+@media (max-width:560px){.gate{padding:40px 16px 48px}.gate-card{padding:30px 22px}}
+.gate-card p{color:var(--ink-soft);font-size:.92rem;text-align:left}
+.gate-btns{display:grid;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+border-radius:999px;border:1px solid transparent;padding:12px 26px;min-height:48px;
+font-weight:700;text-decoration:none;cursor:pointer;transition:background.2s,border-color.2s,transform.15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-deep)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.gate-note{font-size:.78rem;color:var(--ink-faint);margin-top:16px;text-align:center}
+.gate-denied{color:var(--err);font-weight:700}
+
+/* ---------- header ---------- */
+header.site{position:fixed;top:0;left:0;right:0;z-index:50;
+transition:background.3s,border-color.3s;border-bottom:1px solid transparent}
+header.site.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;
+max-width:1080px;margin:0 auto;padding:12px 20px}
+.brand{text-decoration:none;color:var(--ink);line-height:1.15}
+header.site:not(.scrolled)>.nav>.brand{color:#fdf6ee}
+.brand>.latin{font-size:1.35rem;font-weight:600}
+.brand small{display:block;font-size:.62rem;letter-spacing:.34em;color:var(--gold)}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:500;
+padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--accent)}
+.nav-links a.cta{background:var(--accent);color:#fff;font-weight:700;padding:10px 20px}
+.nav-links a.cta:hover{background:var(--accent-deep);color:#fff}
+@media (max-width:760px){.nav-links a:not(.cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;
+padding:130px 0 64px;overflow:hidden;background:#241611}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero::after{content:"";position:absolute;inset:0;
+background:linear-gradient(180deg,rgba(26,13,7,.42) 0%,rgba(26,13,7,.08) 38%,rgba(26,13,7,.78) 100%)}
+.hero>.wrap{position:relative;z-index:2;width:100%}
+.hero>.wrap>.latin{font-size:clamp(2.6rem,9vw,4.6rem);font-weight:500;line-height:1.05;margin:0;
+text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hero>.wrap>.jp-sub{letter-spacing:.42em;font-size:.85rem;color:#f3d9b8;margin:6px 0 22px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(1.5rem,5.2vw,2.3rem);
+font-weight:600;line-height:1.6;margin:0 0 14px;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.hero p.lead{max-width:560px;color:#f5e9dc;font-size:.98rem;margin:0 0 28px;
+text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn-light{background:#fff;color:#33241c}
+.btn-light:hover{background:#f6e3d8}
+.btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-outline-w:hover{border-color:#fff;color:#fff}
+
+/* ---------- concept ---------- */
+.concept-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media (max-width:820px){.concept-grid{grid-template-columns:1fr}}
+.concept-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.concept-grid figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2.1}
+.points{display:grid;gap:18px;margin-top:26px}
+.point{display:flex;gap:16px}
+.point>.num{font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:var(--gold);
+line-height:1;flex:none;width:44px}
+.point h3{font-family:"Noto Serif JP",serif;font-size:1.05rem;margin:0 0 4px}
+.point p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- compare ---------- */
+.compare{background:var(--bg-soft)}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+table.cmp th,table.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:none}
+table.cmp thead th{font-family:"Noto Serif JP",serif;background:var(--surface-2)}
+table.cmp thead th.us{color:var(--accent)}
+table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--ink-soft);font-size:.86rem}
+table.cmp td.us{font-weight:700}
+.free-note{margin-top:16px;color:var(--ink-soft);font-size:.88rem}
+  @media (max-width:640px){
+    .table-scroll{overflow-x:visible}
+    table.cmp{min-width:0}
+    table.cmp thead{display:none}
+    table.cmp,table.cmp tbody,table.cmp tr,table.cmp th,table.cmp td{display:block;width:100%}
+    table.cmp tr{padding:12px 0;border-bottom:1px solid var(--line)}
+    table.cmp tr:last-child{border-bottom:none}
+    table.cmp tbody th{border-bottom:none;padding:2px 18px 6px;font-size:.95rem;color:var(--ink)}
+    table.cmp td{border-bottom:none;padding:3px 18px}
+    table.cmp td::before{content:"女性用風俗：";font-size:.78rem;font-weight:700;color:var(--ink-faint);margin-right:6px}
+    table.cmp td.us::before{content:"AFTERGLOW：";color:var(--accent)}
+  }
+
+/* ---------- menu ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:820px){.menu-grid{grid-template-columns:1fr}}
+.menu-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+padding:28px 24px;position:relative}
+.menu-card.hot{border-color:var(--gold);box-shadow:var(--shadow)}
+.menu-card>.tag{position:absolute;top:-12px;right:18px;background:var(--gold);color:#fff;
+font-size:.72rem;font-weight:700;border-radius:999px;padding:4px 12px;letter-spacing:.06em}
+.menu-card h3{font-family:"Noto Serif JP",serif;font-size:1.12rem;margin:0 0 2px}
+.menu-card>.time{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.1em}
+.menu-card>.price{font-family:"Noto Serif JP",serif;font-size:1.9rem;margin:12px 0 4px}
+.menu-card>.price>small{font-size:.8rem;color:var(--ink-soft)}
+.menu-card ul{margin:14px 0 0;padding:0;list-style:none;color:var(--ink-soft);font-size:.9rem}
+.menu-card ul li{padding:5px 0 5px 20px;position:relative}
+.menu-card ul li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;
+border-radius:50%;background:var(--accent-soft);border:1.5px solid var(--accent)}
+.fee-table{width:100%;border-collapse:collapse;margin:18px 0 4px;font-size:.93rem;
+border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fee-table th,.fee-table td{padding:11px 14px;text-align:left;vertical-align:top}
+.fee-table tr+tr th,.fee-table tr+tr td{border-top:1px solid var(--line)}
+.fee-table th{font-family:"Noto Serif JP",serif;background:var(--surface-2);white-space:nowrap;width:42%}
+.fee-table td{font-weight:700}
+.fee-table td>span{display:block;font-weight:400;font-size:.82rem;color:var(--ink-soft)}
+
+/* ---------- therapists ---------- */
+.therapists{background:var(--night);color:#f3e7da}
+.therapists>.wrap>.sec-head>h2{color:#fdf6ee}
+.therapists>.wrap>.sec-head>p{color:#cdb39d}
+.th-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:820px){.th-grid{grid-template-columns:1fr}}
+.th-card{background:#2e1e14;border:1px solid #4a3423;border-radius:var(--radius);padding:28px 24px}
+.th-ava{width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+font-family:"Cormorant Garamond",serif;font-size:1.8rem;color:#fff;margin-bottom:16px;
+background:radial-gradient(circle at 32% 30%,#d99a6c,#a9502f 72%)}
+.th-ava-word{font-size:1.05rem;letter-spacing:.08em}
+.th-card:nth-child(2)>.th-ava{background:radial-gradient(circle at 32% 30%,#c8a15e,#8a6428 72%)}
+.th-card:nth-child(3)>.th-ava{background:radial-gradient(circle at 32% 30%,#a97a68,#6e4034 72%)}
+.th-card h3{font-family:"Noto Serif JP",serif;font-size:1.25rem;margin:0}
+.th-card>.role{color:#d3ab6d;font-size:.8rem;letter-spacing:.14em;margin:2px 0 12px}
+.th-card p{color:#d8c3ae;font-size:.9rem;margin:0 0 14px}
+.th-tags{display:flex;flex-wrap:wrap;gap:6px}
+.th-tags span{font-size:.74rem;border:1px solid #5b4430;border-radius:999px;padding:4px 10px;color:#e8d5bf}
+.th-meta{margin-top:16px;padding-top:14px;border-top:1px solid #4a3423;font-size:.82rem;color:#b99a7f}
+.sample-note{margin-top:22px;font-size:.8rem;color:#a5886e}
+
+/* ---------- areas ---------- */
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.area-note{margin:22px 0 0;text-align:center;color:var(--ink-soft);font-size:.95rem}
+@media (max-width:820px){.area-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.area-grid{grid-template-columns:1fr}}
+.area-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.area-card h3{font-family:"Noto Serif JP",serif;font-size:1.3rem;margin:0 0 2px}
+.area-card>.en{font-family:"Cormorant Garamond",serif;letter-spacing:.18em;color:var(--gold);
+font-size:.78rem;text-transform:uppercase}
+.area-card p{color:var(--ink-soft);font-size:.89rem;margin:10px 0 0}
+.area-card>.status{display:inline-block;margin-top:14px;font-size:.76rem;font-weight:700;
+border-radius:999px;padding:4px 12px;background:var(--accent-soft);color:var(--accent)}
+.area-card>.status.req{background:var(--gold-soft);color:#8a6428}
+@media (prefers-color-scheme: dark){.area-card>.status.req{color:var(--gold)}}
+.travel-banner{margin-top:34px;border-radius:var(--radius);overflow:hidden;position:relative;
+min-height:230px;display:flex;align-items:flex-end;color:#fff}
+.travel-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.travel-banner::after{content:"";position:absolute;inset:0;
+background:linear-gradient(90deg,rgba(26,13,7,.88),rgba(26,13,7,.62) 60%,rgba(26,13,7,.4))}
+.travel-banner>.inner{position:relative;z-index:2;padding:28px;max-width:560px}
+.travel-banner h3{font-family:"Noto Serif JP",serif;font-size:1.3rem;margin:0 0 6px}
+.travel-banner p{margin:0;color:#f3e4d3;font-size:.92rem}
+
+/* ---------- flow ---------- */
+.flow{background:var(--bg-soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.step>.no{font-family:"Cormorant Garamond",serif;font-size:2.1rem;color:var(--gold);line-height:1}
+.step h3{font-family:"Noto Serif JP",serif;font-size:1.02rem;margin:10px 0 6px}
+.step p{margin:0;color:var(--ink-soft);font-size:.88rem}
+.step>p>.hl{color:var(--accent);font-weight:700}
+
+/* ---------- booking form ---------- */
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;
+padding:36px 30px;box-shadow:var(--shadow)}
+@media (max-width:560px){.form-card{padding:28px 20px}}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:640px){.f-grid{grid-template-columns:1fr}}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:.88rem}
+.field>label>.req{color:var(--accent);font-size:.74rem;margin-left:6px}
+.field>label>.opt{color:var(--ink-faint);font-size:.74rem;margin-left:6px;font-weight:400}
+.field input,.field select,.field textarea{border:1px solid var(--line-strong);border-radius:10px;
+background:var(--bg);color:var(--ink);padding:11px 13px;width:100%}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.cand{border:1px dashed var(--line-strong);border-radius:12px;padding:16px;background:var(--surface-2)}
+.cand legend{font-weight:700;font-size:.9rem;padding:0 6px}
+.cand>.f-grid{gap:12px}
+.hint{font-size:.8rem;color:var(--ink-soft);margin:0}
+.hint.warn{color:var(--accent);font-weight:700}
+.form-err{display:none;background:#fbeae8;color:#8c2f24;border:1px solid #eec5c0;
+border-radius:10px;padding:12px 16px;font-size:.88rem;margin-bottom:18px}
+@media (prefers-color-scheme: dark){.form-err{background:#3d1d18;color:#f0b8ae;border-color:#6b3a30}}
+.form-err.show{display:block}
+.summary{display:none;margin-top:26px;border:1px solid var(--gold);border-radius:14px;
+padding:24px;background:var(--gold-soft)}
+.summary.show{display:block}
+.summary h3{font-family:"Noto Serif JP",serif;margin:0 0 8px;font-size:1.1rem}
+.summary pre{white-space:pre-wrap;word-break:break-word;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:16px;font-size:.86rem;
+font-family:"Noto Sans JP",sans-serif;line-height:1.8;color:var(--ink)}
+.summary>.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.copied{font-size:.82rem;color:var(--ok);font-weight:700;align-self:center}
+
+/* ---------- survey & faq ---------- */
+.voices-grid,.survey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.voices-grid,.survey-grid{grid-template-columns:1fr}}
+.voice,.survey-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.voice>.stars{color:var(--gold);letter-spacing:.2em;font-size:.85rem}
+.voice p{font-size:.92rem;margin:10px 0 12px}
+.voice>.who{color:var(--ink-faint);font-size:.8rem}
+.survey-card>.who{font-weight:700;font-size:.92rem;margin:0 0 4px}
+.survey-card>.meta{color:var(--ink-faint);font-size:.78rem;margin:0 0 16px}
+.survey-card dl{margin:0;display:grid;gap:0}
+.survey-card dl>div{padding:10px 0;border-top:1px solid var(--line)}
+.survey-card dl>div:first-child{border-top:none;padding-top:2px}
+.survey-card dt{font-size:.76rem;font-weight:700;color:var(--ink-faint);letter-spacing:.04em;margin:0 0 2px}
+.survey-card dd{margin:0;font-size:.92rem}
+.survey-card dd .stars{color:var(--gold);letter-spacing:.18em;font-size:.85rem;margin-right:6px}
+.survey-card .free{margin:14px 0 0;padding:14px;background:var(--surface-2);border-radius:10px;font-size:.88rem;color:var(--ink-soft)}
+.survey-card .free strong{display:block;font-size:.76rem;color:var(--ink-faint);letter-spacing:.04em;margin-bottom:4px}
+.survey-card>.therapist{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:4px 12px;margin:0 0 14px}
+.survey-card>.body{margin:0;font-size:.92rem;line-height:1.95;color:var(--ink)}
+.survey-card>.source-note{margin:14px 0 0;font-size:.78rem;color:var(--ink-faint)}
+.survey-note{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;color:var(--ink-soft);font-size:.9rem}
+.survey-note strong{color:var(--ink)}
+.faq-list{display:grid;gap:10px;max-width:820px}
+details.faq{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.faq summary{cursor:pointer;padding:18px 20px;font-weight:700;list-style:none;
+display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:56px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:400;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq>.a{padding:0 20px 20px;color:var(--ink-soft);font-size:.93rem}
+details.faq>.a>p{margin:0}
+details.faq>.a>p+p{margin-top:12px}
+details.faq>.a>ul{margin:10px 0 0;padding-left:1.4em;display:grid;gap:4px}
+
+/* ---------- sns / footer ---------- */
+.sns{background:var(--bg-soft)}
+.sns-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.sns-grid{grid-template-columns:1fr}}
+.sns-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.sns-card h3{font-family:"Noto Serif JP",serif;margin:0 0 4px;font-size:1.08rem}
+.sns-card>.handle{font-family:"Cormorant Garamond",serif;letter-spacing:.08em;color:var(--accent);
+font-size:1.15rem;font-weight:600}
+.sns-card p{color:var(--ink-soft);font-size:.89rem;margin:8px 0 0}
+.sns-card>.soon{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:var(--gold-soft);color:#8a6428;border-radius:999px;padding:4px 12px}
+@media (prefers-color-scheme: dark){.sns-card>.soon{color:var(--gold)}}
+.sns-card>.open{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:#06c755;color:#fff;border-radius:999px;padding:4px 12px}
+.sns-card>.handle a{color:inherit;text-decoration:none}
+.sns-card>.handle a:hover{text-decoration:underline}
+.sns-card>a.live{display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;
+background:var(--accent);color:#fff;border-radius:999px;padding:6px 14px;text-decoration:none;min-height:32px}
+.sns-card>a.live:hover{background:var(--accent-deep)}
+.sns-card.line-card{border-color:#06c755}
+footer{background:var(--night);color:#cdb39d;padding:56px 0 40px;font-size:.85rem}
+footer>.wrap>.f-cols>div>.latin{color:#f3e7da;font-size:1.3rem}
+footer h4{color:#f3e7da;font-family:"Noto Serif JP",serif;font-size:.95rem;margin:0 0 10px}
+.f-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-bottom:36px}
+@media (max-width:760px){.f-cols{grid-template-columns:1fr}}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#cdb39d;text-decoration:none}
+footer a:hover{color:#fff}
+.f-bottom{border-top:1px solid #453324;padding-top:22px;display:grid;gap:8px;color:#9d8271;font-size:.78rem}
+/* ---------- homage blocks ---------- */
+.plain-list{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}
+.plain-list li{padding:12px 16px 12px 36px;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:.95rem}
+.plain-list li::before{content:"";position:absolute;left:16px;top:22px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.anxiety-list li{font-weight:700}
+.fine-note{margin:20px 0 0;font-size:.78rem;color:var(--ink-faint);line-height:1.7}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media (max-width:820px){.two-col{grid-template-columns:1fr}}
+.menu-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+@media (max-width:820px){.menu-list{grid-template-columns:1fr}}
+.menu-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.menu-item h3{font-family:"Noto Serif JP",serif;font-size:1.02rem;margin:0 0 6px}
+.menu-item p{margin:0;color:var(--ink-soft);font-size:.89rem}
+.safety-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:820px){.safety-grid{grid-template-columns:1fr}}
+.safety-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.safety-item h3{font-family:"Noto Serif JP",serif;font-size:1rem;margin:0 0 6px}
+.safety-item p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.th-qa{margin:14px 0 0;display:grid;gap:8px;font-size:.86rem;color:#d8c3ae}
+.th-qa div{display:grid;grid-template-columns:86px 1fr;gap:10px}
+.th-qa dt{color:#d3ab6d;font-weight:700}.th-qa dd{margin:0}
+.dayflow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+@media (max-width:900px){.dayflow{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.dayflow{grid-template-columns:1fr}}
+.cta-band{background:var(--night);color:#f3e7da;padding:56px 0}
+.cta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+@media (max-width:820px){.cta-grid{grid-template-columns:1fr 1fr}}
+.cta-grid a{background:#2e1e14;border:1px solid #4a3423;border-radius:12px;padding:18px;color:#f3e7da;text-decoration:none;font-weight:700;text-align:center}
+.cta-band .center{text-align:center}
+
+/* ---------- booking page / conditions ---------- */
+.conditions-card{background:var(--surface);border:1px solid var(--gold);border-radius:14px;padding:28px 28px;margin:0 0 24px;box-shadow:var(--shadow)}
+.conditions-card h3{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:0 0 8px;line-height:1.5}
+.conditions-card>.latin{color:var(--gold);font-size:.85rem;text-transform:uppercase;margin:0 0 4px;letter-spacing:.14em}
+.conditions-card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.conditions-card ul{margin:14px 0;padding:0;list-style:none;display:grid;gap:8px}
+.conditions-card ul li{padding:12px 14px 12px 36px;position:relative;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:.95rem;color:var(--ink)}
+.conditions-card ul li::before{content:"";position:absolute;left:16px;top:20px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.conditions-card .sub-box{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.conditions-card .sub-box h4{font-family:"Noto Serif JP",serif;font-size:.98rem;margin:0 0 6px}
+.booking-teaser{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:36px 30px;box-shadow:var(--shadow);text-align:center}
+.booking-teaser h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.4rem,4vw,1.9rem);margin:0 0 10px;line-height:1.5}
+.booking-teaser p{color:var(--ink-soft);max-width:640px;margin:0 auto 14px;font-size:.95rem}
+.booking-teaser ul{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;list-style:none;margin:16px 0 22px;padding:0}
+.booking-teaser ul li{font-size:.82rem;font-weight:700;border:1px solid var(--line-strong);border-radius:999px;padding:6px 14px;background:var(--surface-2)}
+
+.cta-band h2{font-family:"Noto Serif JP",serif;color:#fdf6ee;margin:0 0 10px}
+</style>
+<style>
+/* 下層ページ用（固定ヘッダー分の余白と見出し・内部リンク） */
+header.site{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-color:var(--line)}
+header.site:not(.scrolled)>.nav>.brand{color:var(--ink)}
+.subpage-main{padding-top:64px}
+.sec-head h1{font-family:"Noto Serif JP",serif;font-size:clamp(1.55rem,4.5vw,2.1rem);font-weight:700;line-height:1.45;margin:0 0 12px}
+.therapists>.wrap>.sec-head>h1{color:#fdf6ee}
+.page-links{padding:56px 0}
+.page-links .row{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<!-- 年齢確認 -->
+<div class="gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="gate-inner">
+<p class="latin">AFTERGLOW</p>
+<p class="jp-sub">ア フ タ ー グ ロ ウ</p>
+<p class="gate-headline">無料の女性用性感体験を、<br />安心できる形で。</p>
+<p class="gate-lead">AFTERGLOWは、関西を拠点に、女性用風俗の現場で長く腕を磨き、高い評価を得てきた40代〜50代の紳士だけが対応します。「感じにくい」「イキにくい」といった体の悩みを抱えたままにせず、自分の感じ方を知るきっかけとして、初めての方にも安心してお試しいただけます。</p>
+<div class="gate-card">
+<p id="gateTitle" class="serif" style="font-size:1.15rem;margin:0 0 10px">年齢確認</p>
+<p>当サイトは18歳未満の方のご閲覧・ご利用はお断りします。</p>
+<p id="gateMsg">あなたは18歳以上ですか？</p>
+<div class="gate-btns">
+<button class="btn btn-primary" id="gateYes" type="button">18歳以上です（入る）</button>
+<button class="btn btn-ghost" id="gateNo" type="button">18歳未満です（出る）</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<header class="site" id="siteHeader">
+<nav class="nav" aria-label="メインナビゲーション">
+<a class="brand" href="../"><span class="latin">AFTERGLOW</span><small>アフターグロウ</small></a>
+<div class="nav-links">
+<a href="../#concept">コンセプト</a>
+<a href="../#menu">体験内容</a>
+<a href="../therapists/">セラピスト</a>
+<a href="../#areas">エリア</a>
+<a href="../faq/">よくある質問</a>
+<a class="cta" href="../booking/">お申し込み</a>
+</div>
+</nav>
+</header>
+
+<main class="subpage-main">
+<section style="padding-top:130px">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="latin">Booking</p>
+<h1>お申し込みフォーム</h1>
+<p>候補日は3つまでご記入いただけます（最低1つ）。お申し込みは、ご希望日の前日までです。年齢は、年齢層ではなく実際の年齢をご記入ください。お申し込みへのご返信は、原則24時間以内を目安にメールでご連絡します。</p>
+</div>
+<div class="conditions-card reveal">
+<p class="latin">Eligibility</p>
+<h3>ご利用条件について</h3>
+<p>AFTERGLOWは無料でご利用いただけるため、ご利用条件を設けています。お申し込みの前に、こちらをご確認ください。</p>
+<ul>
+<li>18歳以上の女性</li>
+<li>見た目に気を使っている方</li>
+<li>体型に気をつけている方</li>
+</ul>
+<p>いずれも自己申告制で、運営が基準を設けて判定するものではありません。ご自身で「気を付けている」と思われる方は、どうぞお気軽にお申し込みください。</p>
+<div class="sub-box">
+<h4>40代以上の方について</h4>
+<p>40代以上の方もご利用いただけます。ただし、原則として<strong>30代以下に見える方に限らせていただきます</strong>。見た目の年齢はご本人の判断でお申し込みください。運営が判定することはありません。なお、40代以上の方はホテル代を全額ご負担いただきます（30代以下は無料です）。詳しくは「よくある質問」の「40代以上でも利用できますか？」「ホテル代は誰が負担しますか？」もあわせてご覧ください。</p>
+</div>
+<div class="sub-box">
+<h4>年齢確認について</h4>
+<p>AFTERGLOWは、安心してご利用いただけるよう、公安委員会にインターネット異性紹介事業の届出を行っています。そのため、法律の定めに従い、身分証による年齢確認を行わせていただきます。お申し込み後に、運転免許証やマイナンバーカードなど、顔写真と生年月日が確認できる身分証の写真をメールでお送りください。番号や住所など、確認に不要な部分は隠していただいて構いません。お送りいただいた写真は年齢確認のためだけに使用し、確認後は速やかに削除します。</p>
+</div>
+</div>
+<div class="form-card reveal" style="text-align:center">
+<p class="latin" style="color:var(--gold);font-size:.9rem;text-transform:uppercase;margin:0 0 6px">Application</p>
+<h3 class="serif" style="font-size:1.25rem;margin:0 0 12px;line-height:1.5">お申し込みは専用フォームから受け付けています</h3>
+<p style="color:var(--ink-soft);margin:0 auto;max-width:620px">下のボタンから専用フォーム（Googleフォーム）を開き、必要事項をご記入ください。</p>
+<ul style="text-align:left;max-width:620px;margin:20px auto 26px;padding-left:1.3em;display:grid;gap:8px;color:var(--ink-soft);font-size:.93rem">
+<li>候補日は3つまでご記入いただけます（最低1つです）。ご希望日の前日までお申し込みいただけます。</li>
+<li>日程は運営が調整のうえ、原則24時間以内を目安に、ご記入いただいたメールアドレスへご連絡します。</li>
+<li>お申し込み後、身分証による年齢確認をお願いしています。身分証の写真の送り方は、運営からのメールでご案内します（詳しくは上記の「年齢確認について」をご覧ください）。</li>
+</ul>
+<a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfhHgJcApSqkYc2-vf43a8oFWTQ7GoJF0tjE-YHejfoOP39vA/viewform" target="_blank" rel="noopener" style="font-size:1.05rem;padding:16px 42px">お申し込みフォームを開く</a>
+<p class="hint" style="margin:16px 0 0">フォームは新しいタブで開きます。送信後のご連絡は、運営からメールでお送りします。</p>
+</div>
+<p style="margin:28px 0 0"><a class="btn btn-ghost" href="../">← トップページに戻る</a></p>
+</div>
+</section>
+</main>
+
+<nav class="page-links" aria-label="ページ内リンク">
+<div class="wrap">
+<div class="row">
+<a class="btn btn-ghost" href="../">トップページに戻る</a>
+<a class="btn btn-ghost" href="../therapists/">セラピスト</a>
+<a class="btn btn-ghost" href="../voices/">女性の感想</a>
+<a class="btn btn-ghost" href="../faq/">よくある質問</a>
+<a class="btn btn-primary" href="../booking/">お申し込み</a>
+</div>
+</div>
+</nav>
+
+<footer>
+<div class="wrap">
+<div class="f-cols">
+<div>
+<p class="latin">AFTERGLOW</p>
+<p style="margin:8px 0 0">女性と担当の紳士をおつなぎする、無料のマッチングサービスです。</p>
+</div>
+<div>
+<h4>メニュー</h4>
+<ul>
+<li><a href="../#concept">コンセプト</a></li>
+<li><a href="../#menu">体験内容</a></li>
+<li><a href="../therapists/">セラピスト</a></li>
+<li><a href="../voices/">女性の感想</a></li>
+<li><a href="../faq/">よくある質問</a></li>
+<li><a href="../#areas">対応エリア</a></li>
+<li><a href="../booking/">お申し込み</a></li>
+</ul>
+</div>
+<div>
+<h4>ご利用にあたって</h4>
+<ul>
+<li>当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。</li>
+<li>ご利用条件（40代以上の方・身体つきについて）は<a href="../booking/">お申し込みページ</a>と「よくある質問」に掲載しています。ホテル代については「よくある質問」をご覧ください。</li>
+<li>施術中の無理な要求・迷惑行為はお断りします。</li>
+<li>体調不良時は施術をお控えください。</li>
+<li>セラピストの募集は現在行っておりません。</li>
+</ul>
+</div>
+</div>
+<div class="f-bottom">
+<span>運営：AFTERGLOW運営チーム（関西拠点）／ お問い合わせ：<a href="mailto:afterglow.officialjp@gmail.com">afterglow.officialjp@gmail.com</a></span>
+<span>インターネット異性紹介事業 届出番号：62260027000（大阪府公安委員会）</span>
+<span>© 2026 AFTERGLOW.</span>
+</div>
+</div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+/* 年齢確認ゲート（トップと同方式。本文はHTML内に静的に存在します） */
+var gate = document.getElementById('ageGate');
+var gateMsg = document.getElementById('gateMsg');
+var verified = false;
+try { verified = sessionStorage.getItem('afterglow-age-verified') === '1'; } catch(e) {}
+if (verified) { gate.hidden = true; }
+document.getElementById('gateYes').addEventListener('click', function(){
+try { sessionStorage.setItem('afterglow-age-verified', '1'); } catch(e) {}
+gate.hidden = true;
+document.body.style.overflow = '';
+});
+document.getElementById('gateNo').addEventListener('click', function(){
+gateMsg.textContent = '当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。';
+gateMsg.classList.add('gate-denied');
+});
+if (!verified) { document.body.style.overflow = 'hidden'; }
+
+/* ヘッダーのスクロール状態 */
+var header = document.getElementById('siteHeader');
+function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 30);}
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* FAQ：ひとつ開いたら他を閉じる */
+var faqs = document.querySelectorAll('details.faq');
+faqs.forEach(function(d){
+d.addEventListener('toggle', function(){
+if (d.open){ faqs.forEach(function(o){ if (o!== d) o.open = false;});}
+});
+});
+})();
+</script>
+</body>
+</html>
