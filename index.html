@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>女性用風俗 AFTERGLOW｜無料の女性用性感体験</title>
-<meta name="description" content="AFTERGLOW（アフターグロー）は、女性のための無料の女性用風俗（女風）です。カウンセリングから始まる性感体験を、体験料0円でお届けします。対応するのは女性用風俗で熟練・高評価の40代〜50代の紳士のみ。完全予約制です。" />
+<meta name="description" content="AFTERGLOW（アフターグロウ）は、女性のための無料の女性用風俗（女風）です。カウンセリングから始まる性感体験を、体験料0円でお届けします。対応するのは女性用風俗で熟練・高評価の40代〜50代の紳士のみ。完全予約制です。" />
 <link rel="canonical" href="https://afterglowjapan.github.io/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AFTERGLOW" />
@@ -27,13 +27,13 @@
   "@graph": [
     {
       "@type": "Organization",
-      "name": "AFTERGLOW", "logo": "https://afterglowjapan.github.io/apple-touch-icon.png", "sameAs": ["https://x.com/afterglowjapan", "https://www.instagram.com/afterglow.japan/"],
+      "name": "AFTERGLOW", "alternateName": ["アフターグロウ", "アフターグロー", "グロウ"], "logo": "https://afterglowjapan.github.io/apple-touch-icon.png", "sameAs": ["https://x.com/afterglowjapan", "https://www.instagram.com/afterglow.japan/"],
       "url": "https://afterglowjapan.github.io/",
       "description": "女性のための無料の女性用風俗。関西を拠点に、女性用風俗で熟練・高評価の40代〜50代の紳士だけが対応します。",
       "areaServed": ["大阪", "神戸", "京都", "名古屋", "東京", "仙台", "札幌", "福岡", "沖縄"],
       "contactPoint": {"@type": "ContactPoint", "email": "afterglow.officialjp@gmail.com", "contactType": "customer service", "availableLanguage": "Japanese"}
     },
-    {"@type": "WebSite", "name": "AFTERGLOW", "url": "https://afterglowjapan.github.io/", "inLanguage": "ja"}
+    {"@type": "WebSite", "name": "AFTERGLOW", "alternateName": ["アフターグロウ", "アフターグロー", "グロウ"], "url": "https://afterglowjapan.github.io/", "inLanguage": "ja"}
   ]
 }
 </script>
@@ -497,7 +497,7 @@ footer a:hover{color:#fff}
 <div style="margin-top:64px" class="reveal">
 <div class="sec-head">
 <p class="latin">About AFTERGLOW</p>
-<h2>AFTERGLOWとは？<br />あなたのペースで、ゆっくりと</h2>
+<h2>AFTERGLOW（アフターグロウ）とは？<br />あなたのペースで、ゆっくりと</h2>
 <p>AFTERGLOWは、女性が自分のペースで心と体をほぐしていくための、無料の女性用風俗です。決まった場所に足を運ぶのではなく、ご希望に合わせて日程を組み立て、経験豊かな紳士が担当します。少し緊張している方も、体の悩みを抱えている方も、まずはカウンセリングでゆっくりお話を聞かせてください。「こうしてほしい」も「これはしてほしくない」も、あなたの気持ちに耳を傾けながら、無理のない時間を一緒に作っていきます。体験料は無料ですので、初めての方もどうぞ気軽にお試しください。</p>
 </div>
 <ul class="plain-list">
@@ -869,14 +869,14 @@ footer a:hover{color:#fff}
 var gate = document.getElementById('ageGate');
 var gateMsg = document.getElementById('gateMsg');
 document.getElementById('gateYes').addEventListener('click', function(){
-gate.hidden = true;
+try{sessionStorage.setItem('afterglow-age-verified','1');}catch(e){} gate.hidden = true;
 document.body.style.overflow = '';
 });
 document.getElementById('gateNo').addEventListener('click', function(){
 gateMsg.textContent = '当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。';
 gateMsg.classList.add('gate-denied');
 });
-document.body.style.overflow = 'hidden';
+try{if(sessionStorage.getItem('afterglow-age-verified')==='1'){gate.hidden=true;}else{document.body.style.overflow='hidden';}}catch(e){document.body.style.overflow='hidden';}
 
 /* ヘッダーのスクロール状態 */
 var header = document.getElementById('siteHeader');
