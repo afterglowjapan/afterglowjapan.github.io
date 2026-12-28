@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>セラピスト紹介｜女性用風俗 AFTERGLOW</title>
-<meta name="description" content="AFTERGLOW（アフターグロー）のセラピスト紹介。女性用風俗（女風）で高評価を得ている40代〜50代の紳士、KEI・TAKE・SHOの人柄や得意な施術をご紹介します。" />
+<meta name="description" content="AFTERGLOW（アフターグロウ）のセラピスト紹介。女性用風俗（女風）で高評価を得ている40代〜50代の紳士、KEI・TAKE・SHOの人柄や得意な施術をご紹介します。" />
 <link rel="canonical" href="https://afterglowjapan.github.io/therapists/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AFTERGLOW" />
@@ -545,14 +545,14 @@ header.site:not(.scrolled)>.nav>.brand{color:var(--ink)}
 var gate = document.getElementById('ageGate');
 var gateMsg = document.getElementById('gateMsg');
 document.getElementById('gateYes').addEventListener('click', function(){
-gate.hidden = true;
+try{sessionStorage.setItem('afterglow-age-verified','1');}catch(e){} gate.hidden = true;
 document.body.style.overflow = '';
 });
 document.getElementById('gateNo').addEventListener('click', function(){
 gateMsg.textContent = '当サイトは、成人女性を対象とした女性用性感体験を提供しています。18歳未満の方のご閲覧・ご利用はお断りします。';
 gateMsg.classList.add('gate-denied');
 });
-document.body.style.overflow = 'hidden';
+try{if(sessionStorage.getItem('afterglow-age-verified')==='1'){gate.hidden=true;}else{document.body.style.overflow='hidden';}}catch(e){document.body.style.overflow='hidden';}
 
 /* ヘッダーのスクロール状態 */
 var header = document.getElementById('siteHeader');
