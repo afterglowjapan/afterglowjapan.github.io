@@ -924,7 +924,7 @@ function syncView(){
 if (window.location.hash === '#voices'){
 window.location.href = 'voices/';
 } else if (window.location.hash === '#booking'){
-showBooking();
+location.replace('booking/');
 } else if (!bookingView.hidden){
 var id = window.location.hash ? window.location.hash.slice(1) : '';
 showMain(id && id !== 'booking' ? id : null);
